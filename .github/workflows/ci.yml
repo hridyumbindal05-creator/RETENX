@@ -29,7 +29,7 @@ jobs:
           python -m database.seed
           python -m machine_learning.train
           python -c "from backend.app.core.database import SessionLocal; from machine_learning.predictor import score_all_customers_to_db; db = SessionLocal(); score_all_customers_to_db(db); db.close()"
-          pytest -v tests/test_retenx.py
+          python -m pytest -v tests/test_retenx.py
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
