@@ -1,0 +1,9 @@
+{
+  "health_check_ms": 12.17,
+  "executive_overview_ms": 173.04,
+  "customer_360_page_ms": 17.98,
+  "revenue_105k_aggregation_ms": 61.12,
+  "single_predict_shap_ms": 824.88,
+  "milp_optimization_ms": 33.07,
+  "offline_ai_assistant_ms": 24.41
+}

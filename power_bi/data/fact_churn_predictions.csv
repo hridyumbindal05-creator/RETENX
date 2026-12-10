@@ -1,0 +1,3151 @@
+customer_id,churn_probability,risk_tier,expected_revenue_at_risk,top_risk_factor
+CUST-00001,0.0009,Low,0.11,Low Usage / Tenure Profile
+CUST-00002,0.0505,Low,5.88,Non-Active Account Status
+CUST-00003,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00004,0.0012,Low,0.15,Low Usage / Tenure Profile
+CUST-00005,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00006,0.001,Low,0.13,Low Usage / Tenure Profile
+CUST-00007,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-00008,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00009,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00010,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-00011,0.001,Low,0.12,Low Usage / Tenure Profile
+CUST-00012,0.0019,Low,0.25,Non-Active Account Status
+CUST-00013,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00014,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00015,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00016,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00017,0.7976,Critical,95.23,Non-Active Account Status
+CUST-00018,0.0403,Low,4.3,Non-Active Account Status
+CUST-00019,0.8374,Critical,106.01,Non-Active Account Status
+CUST-00020,0.0004,Low,0.04,Low Usage / Tenure Profile
+CUST-00021,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00022,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-00023,1.0,Critical,130.31,Customer Complaint Flag
+CUST-00024,0.0025,Low,1.99,Customer Complaint Flag
+CUST-00025,0.9997,Critical,125.25,Customer Complaint Flag
+CUST-00026,0.0023,Low,0.26,Low Usage / Tenure Profile
+CUST-00027,0.9985,Critical,116.94,Non-Active Account Status
+CUST-00028,1.0,Critical,106.01,Customer Complaint Flag
+CUST-00029,0.9855,Critical,107.32,Non-Active Account Status
+CUST-00030,0.0027,Low,0.33,Low Usage / Tenure Profile
+CUST-00031,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00032,0.9999,Critical,130.25,Customer Complaint Flag
+CUST-00033,0.0044,Low,0.5,Low Usage / Tenure Profile
+CUST-00034,0.0003,Low,0.13,Low Usage / Tenure Profile
+CUST-00035,0.0002,Low,0.08,Low Usage / Tenure Profile
+CUST-00036,0.0011,Low,0.12,Low Usage / Tenure Profile
+CUST-00037,0.0039,Low,0.42,Non-Active Account Status
+CUST-00038,0.0014,Low,0.17,Low Usage / Tenure Profile
+CUST-00039,0.0001,Low,0.05,Low Usage / Tenure Profile
+CUST-00040,0.0008,Low,0.1,Low Usage / Tenure Profile
+CUST-00041,0.0019,Low,0.22,Non-Active Account Status
+CUST-00042,0.6934,High,87.87,Non-Active Account Status
+CUST-00043,0.0012,Low,0.15,Low Usage / Tenure Profile
+CUST-00044,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00045,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-00046,0.0001,Low,0.06,Low Usage / Tenure Profile
+CUST-00047,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00048,0.001,Low,0.38,Low Usage / Tenure Profile
+CUST-00049,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-00050,0.9989,Critical,108.42,Low Usage / Tenure Profile
+CUST-00051,0.0011,Low,0.12,Low Usage / Tenure Profile
+CUST-00052,0.036,Low,3.78,Low Usage / Tenure Profile
+CUST-00053,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00054,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-00055,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00056,0.0003,Low,0.14,Low Usage / Tenure Profile
+CUST-00057,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00058,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00059,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00060,0.0003,Low,0.05,Low Usage / Tenure Profile
+CUST-00061,0.0042,Low,0.51,Low Usage / Tenure Profile
+CUST-00062,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00063,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-00064,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00065,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00066,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00067,0.0009,Low,0.1,Low Usage / Tenure Profile
+CUST-00068,0.0011,Low,0.12,Low Usage / Tenure Profile
+CUST-00069,0.9992,Critical,105.58,Customer Complaint Flag
+CUST-00070,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00071,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00072,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-00073,0.9997,Critical,127.22,Customer Complaint Flag
+CUST-00074,0.0035,Low,2.43,Customer Complaint Flag
+CUST-00075,0.0935,Low,18.32,Low Usage / Tenure Profile
+CUST-00076,0.0028,Low,0.32,Low Usage / Tenure Profile
+CUST-00077,0.9565,Critical,107.67,Low Usage / Tenure Profile
+CUST-00078,0.9989,Critical,122.08,Customer Complaint Flag
+CUST-00079,0.9789,Critical,116.94,Low Usage / Tenure Profile
+CUST-00080,0.0046,Low,0.57,Low Usage / Tenure Profile
+CUST-00081,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00082,0.9807,Critical,113.32,Low Usage / Tenure Profile
+CUST-00083,0.0162,Low,3.76,Low Usage / Tenure Profile
+CUST-00084,0.0004,Low,0.08,Low Usage / Tenure Profile
+CUST-00085,0.0012,Low,0.8,Customer Complaint Flag
+CUST-00086,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00087,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-00088,0.0006,Low,0.07,Low Usage / Tenure Profile
+CUST-00089,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00090,0.0006,Low,0.07,Low Usage / Tenure Profile
+CUST-00091,0.0043,Low,0.47,Low Usage / Tenure Profile
+CUST-00092,0.0037,Low,0.46,Low Usage / Tenure Profile
+CUST-00093,0.0012,Low,0.14,Low Usage / Tenure Profile
+CUST-00094,0.0005,Low,0.06,Low Usage / Tenure Profile
+CUST-00095,0.0018,Low,0.2,Low Usage / Tenure Profile
+CUST-00096,0.0001,Low,0.04,Low Usage / Tenure Profile
+CUST-00097,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00098,0.0008,Low,0.16,Low Usage / Tenure Profile
+CUST-00099,0.0003,Low,0.06,Low Usage / Tenure Profile
+CUST-00100,0.9999,Critical,239.62,Customer Complaint Flag
+CUST-00101,0.0055,Low,0.7,Low Usage / Tenure Profile
+CUST-00102,0.0549,Low,6.76,Non-Active Account Status
+CUST-00103,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00104,0.0009,Low,0.12,Low Usage / Tenure Profile
+CUST-00105,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00106,0.0007,Low,0.09,Low Usage / Tenure Profile
+CUST-00107,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00108,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00109,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00110,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-00111,0.0092,Low,1.07,Low Usage / Tenure Profile
+CUST-00112,0.0203,Low,2.23,Customer Complaint Flag
+CUST-00113,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00114,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00115,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00116,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00117,0.0087,Low,1.08,Non-Active Account Status
+CUST-00118,0.0282,Low,3.49,Non-Active Account Status
+CUST-00119,0.8908,Critical,103.53,Non-Active Account Status
+CUST-00120,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-00121,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00122,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-00123,0.9982,Critical,106.91,Non-Active Account Status
+CUST-00124,0.0003,Low,0.07,Low Usage / Tenure Profile
+CUST-00125,0.9967,Critical,105.61,Low Usage / Tenure Profile
+CUST-00126,0.0016,Low,0.19,Low Usage / Tenure Profile
+CUST-00127,0.9927,Critical,112.69,Non-Active Account Status
+CUST-00128,0.9999,Critical,108.65,Customer Complaint Flag
+CUST-00129,0.9999,Critical,107.56,Customer Complaint Flag
+CUST-00130,0.0018,Low,0.22,Low Usage / Tenure Profile
+CUST-00131,0.0004,Low,0.04,Low Usage / Tenure Profile
+CUST-00132,0.997,Critical,128.73,Non-Active Account Status
+CUST-00133,0.0077,Low,0.92,Low Usage / Tenure Profile
+CUST-00134,0.0002,Low,0.05,Low Usage / Tenure Profile
+CUST-00135,0.0001,Low,0.04,Low Usage / Tenure Profile
+CUST-00136,0.0005,Low,0.05,Low Usage / Tenure Profile
+CUST-00137,0.0047,Low,0.61,Non-Active Account Status
+CUST-00138,0.0006,Low,0.07,Low Usage / Tenure Profile
+CUST-00139,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00140,0.0005,Low,0.05,Low Usage / Tenure Profile
+CUST-00141,0.0005,Low,0.06,Non-Active Account Status
+CUST-00142,0.9979,Critical,117.47,Customer Complaint Flag
+CUST-00143,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-00144,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00145,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-00146,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-00147,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00148,0.002,Low,0.44,Low Usage / Tenure Profile
+CUST-00149,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00150,0.9965,Critical,105.06,Low Usage / Tenure Profile
+CUST-00151,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00152,0.9995,Critical,128.34,Customer Complaint Flag
+CUST-00153,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00154,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-00155,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00156,0.0003,Low,0.07,Low Usage / Tenure Profile
+CUST-00157,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00158,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00159,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00160,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-00161,0.0011,Low,0.12,Low Usage / Tenure Profile
+CUST-00162,0.0018,Low,0.23,Non-Active Account Status
+CUST-00163,0.0001,Low,0.09,Low Usage / Tenure Profile
+CUST-00164,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00165,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00166,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00167,0.0058,Low,0.73,Non-Active Account Status
+CUST-00168,0.0131,Low,1.66,Non-Active Account Status
+CUST-00169,0.9925,Critical,112.37,Non-Active Account Status
+CUST-00170,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00171,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00172,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-00173,0.9998,Critical,111.58,Customer Complaint Flag
+CUST-00174,0.0032,Low,0.77,Customer Complaint Flag
+CUST-00175,0.9477,Critical,190.66,Low Usage / Tenure Profile
+CUST-00176,0.0013,Low,0.14,Low Usage / Tenure Profile
+CUST-00177,0.9965,Critical,115.87,Non-Active Account Status
+CUST-00178,0.9998,Critical,130.9,Customer Complaint Flag
+CUST-00179,0.9741,Critical,124.95,Non-Active Account Status
+CUST-00180,0.001,Low,0.12,Low Usage / Tenure Profile
+CUST-00181,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00182,1.0,Critical,128.27,Customer Complaint Flag
+CUST-00183,0.0043,Low,0.94,Low Usage / Tenure Profile
+CUST-00184,0.0002,Low,0.05,Low Usage / Tenure Profile
+CUST-00185,0.0014,Low,1.08,Customer Complaint Flag
+CUST-00186,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00187,0.0032,Low,0.36,Non-Active Account Status
+CUST-00188,0.0008,Low,0.08,Low Usage / Tenure Profile
+CUST-00189,0.0001,Low,0.06,Low Usage / Tenure Profile
+CUST-00190,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-00191,0.0149,Low,1.92,Non-Active Account Status
+CUST-00192,0.0387,Low,4.3,Non-Active Account Status
+CUST-00193,0.0006,Low,0.07,Low Usage / Tenure Profile
+CUST-00194,0.0008,Low,0.1,Low Usage / Tenure Profile
+CUST-00195,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-00196,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-00197,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00198,0.0003,Low,0.08,Low Usage / Tenure Profile
+CUST-00199,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00200,0.8844,Critical,184.12,Low Usage / Tenure Profile
+CUST-00201,0.0105,Low,1.31,Low Usage / Tenure Profile
+CUST-00202,0.8908,Critical,116.14,Non-Active Account Status
+CUST-00203,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00204,0.0019,Low,0.21,Low Usage / Tenure Profile
+CUST-00205,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-00206,0.0007,Low,0.08,Low Usage / Tenure Profile
+CUST-00207,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00208,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00209,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00210,0.0006,Low,0.07,Low Usage / Tenure Profile
+CUST-00211,0.0589,Low,7.25,Low Usage / Tenure Profile
+CUST-00212,0.0029,Low,0.35,Non-Active Account Status
+CUST-00213,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00214,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00215,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00216,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00217,0.0197,Low,2.13,Non-Active Account Status
+CUST-00218,0.0317,Low,3.43,Non-Active Account Status
+CUST-00219,0.8035,Critical,103.8,Non-Active Account Status
+CUST-00220,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-00221,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00222,0.0008,Low,0.09,Low Usage / Tenure Profile
+CUST-00223,0.9981,Critical,122.05,Non-Active Account Status
+CUST-00224,0.0003,Low,0.08,Low Usage / Tenure Profile
+CUST-00225,0.9998,Critical,112.36,Customer Complaint Flag
+CUST-00226,0.0012,Low,0.16,Low Usage / Tenure Profile
+CUST-00227,0.9999,Critical,105.53,Customer Complaint Flag
+CUST-00228,0.9986,Critical,119.29,Non-Active Account Status
+CUST-00229,0.9998,Critical,121.48,Customer Complaint Flag
+CUST-00230,0.0017,Low,0.18,Low Usage / Tenure Profile
+CUST-00231,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-00232,0.9895,Critical,114.65,Non-Active Account Status
+CUST-00233,0.0088,Low,1.14,Low Usage / Tenure Profile
+CUST-00234,0.0002,Low,0.05,Low Usage / Tenure Profile
+CUST-00235,0.0002,Low,0.08,Low Usage / Tenure Profile
+CUST-00236,0.0005,Low,0.06,Low Usage / Tenure Profile
+CUST-00237,0.0036,Low,0.42,Non-Active Account Status
+CUST-00238,0.0007,Low,0.08,Low Usage / Tenure Profile
+CUST-00239,0.0002,Low,0.07,Low Usage / Tenure Profile
+CUST-00240,0.0011,Low,0.12,Low Usage / Tenure Profile
+CUST-00241,0.0038,Low,0.49,Non-Active Account Status
+CUST-00242,0.0021,Low,0.26,Non-Active Account Status
+CUST-00243,0.0018,Low,0.2,Low Usage / Tenure Profile
+CUST-00244,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00245,0.0009,Low,0.11,Low Usage / Tenure Profile
+CUST-00246,0.0002,Low,0.08,Low Usage / Tenure Profile
+CUST-00247,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00248,0.027,Low,5.75,Low Usage / Tenure Profile
+CUST-00249,0.0006,Low,0.07,Low Usage / Tenure Profile
+CUST-00250,0.9984,Critical,115.85,Low Usage / Tenure Profile
+CUST-00251,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-00252,0.0063,Low,0.8,Non-Active Account Status
+CUST-00253,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-00254,0.0005,Low,0.05,Low Usage / Tenure Profile
+CUST-00255,0.0004,Low,0.04,Low Usage / Tenure Profile
+CUST-00256,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-00257,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00258,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00259,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00260,0.0003,Low,0.07,Low Usage / Tenure Profile
+CUST-00261,0.0006,Low,0.06,Low Usage / Tenure Profile
+CUST-00262,0.0025,Low,0.32,Customer Complaint Flag
+CUST-00263,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00264,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00265,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-00266,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00267,0.0048,Low,0.54,Non-Active Account Status
+CUST-00268,0.0008,Low,0.09,Non-Active Account Status
+CUST-00269,0.9284,Critical,100.15,Non-Active Account Status
+CUST-00270,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00271,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00272,0.0004,Low,0.08,Low Usage / Tenure Profile
+CUST-00273,0.9997,Critical,106.23,Customer Complaint Flag
+CUST-00274,0.0,Low,0.02,Low Usage / Tenure Profile
+CUST-00275,0.0003,Low,0.06,Low Usage / Tenure Profile
+CUST-00276,0.0006,Low,0.07,Low Usage / Tenure Profile
+CUST-00277,0.9987,Critical,113.07,Customer Complaint Flag
+CUST-00278,0.9971,Critical,117.74,Customer Complaint Flag
+CUST-00279,0.9797,Critical,125.2,Non-Active Account Status
+CUST-00280,0.0009,Low,0.12,Low Usage / Tenure Profile
+CUST-00281,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00282,0.9832,Critical,107.78,Non-Active Account Status
+CUST-00283,0.0007,Low,0.14,Low Usage / Tenure Profile
+CUST-00284,0.0018,Low,0.37,Customer Complaint Flag
+CUST-00285,0.0018,Low,1.37,Customer Complaint Flag
+CUST-00286,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00287,0.004,Low,0.42,Non-Active Account Status
+CUST-00288,0.0009,Low,0.1,Low Usage / Tenure Profile
+CUST-00289,0.0001,Low,0.04,Low Usage / Tenure Profile
+CUST-00290,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-00291,0.0417,Low,5.28,Non-Active Account Status
+CUST-00292,0.0308,Low,3.27,Non-Active Account Status
+CUST-00293,0.0009,Low,0.12,Low Usage / Tenure Profile
+CUST-00294,0.0007,Low,0.07,Low Usage / Tenure Profile
+CUST-00295,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-00296,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-00297,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00298,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-00299,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-00300,0.9998,Critical,224.18,Customer Complaint Flag
+CUST-00301,0.0028,Low,0.35,Low Usage / Tenure Profile
+CUST-00302,0.8035,Critical,87.12,Non-Active Account Status
+CUST-00303,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00304,0.0029,Low,0.35,Low Usage / Tenure Profile
+CUST-00305,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-00306,0.0095,Low,1.11,Low Usage / Tenure Profile
+CUST-00307,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00308,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00309,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00310,0.0011,Low,0.12,Low Usage / Tenure Profile
+CUST-00311,0.0114,Low,1.34,Low Usage / Tenure Profile
+CUST-00312,0.0479,Low,5.55,Non-Active Account Status
+CUST-00313,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00314,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00315,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00316,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00317,0.0108,Low,1.24,Non-Active Account Status
+CUST-00318,0.0272,Low,3.34,Non-Active Account Status
+CUST-00319,0.5771,High,65.03,Non-Active Account Status
+CUST-00320,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-00321,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00322,0.0004,Low,0.04,Low Usage / Tenure Profile
+CUST-00323,0.9999,Critical,113.44,Customer Complaint Flag
+CUST-00324,0.0003,Low,0.07,Low Usage / Tenure Profile
+CUST-00325,0.9989,Critical,127.0,Customer Complaint Flag
+CUST-00326,0.0006,Low,0.08,Low Usage / Tenure Profile
+CUST-00327,0.9925,Critical,125.06,Non-Active Account Status
+CUST-00328,1.0,Critical,118.86,Customer Complaint Flag
+CUST-00329,0.9969,Critical,121.12,Non-Active Account Status
+CUST-00330,0.21,Low,23.61,Low Usage / Tenure Profile
+CUST-00331,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00332,0.9993,Critical,110.08,Customer Complaint Flag
+CUST-00333,0.9977,Critical,122.83,Customer Complaint Flag
+CUST-00334,0.0002,Low,0.05,Low Usage / Tenure Profile
+CUST-00335,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-00336,0.0012,Low,0.14,Low Usage / Tenure Profile
+CUST-00337,0.0011,Low,0.12,Non-Active Account Status
+CUST-00338,0.0006,Low,0.08,Low Usage / Tenure Profile
+CUST-00339,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00340,0.0007,Low,0.09,Low Usage / Tenure Profile
+CUST-00341,0.0033,Low,0.36,Non-Active Account Status
+CUST-00342,0.0026,Low,0.34,Non-Active Account Status
+CUST-00343,0.0006,Low,0.08,Low Usage / Tenure Profile
+CUST-00344,0.001,Low,0.12,Low Usage / Tenure Profile
+CUST-00345,0.0195,Low,2.45,Low Usage / Tenure Profile
+CUST-00346,0.0002,Low,0.09,Low Usage / Tenure Profile
+CUST-00347,0.0003,Low,0.05,Low Usage / Tenure Profile
+CUST-00348,0.0366,Low,7.52,Low Usage / Tenure Profile
+CUST-00349,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-00350,0.9999,Critical,107.39,Customer Complaint Flag
+CUST-00351,0.0005,Low,0.06,Low Usage / Tenure Profile
+CUST-00352,0.0152,Low,1.66,Non-Active Account Status
+CUST-00353,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-00354,0.0015,Low,0.18,Low Usage / Tenure Profile
+CUST-00355,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00356,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-00357,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-00358,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-00359,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00360,0.0004,Low,0.04,Low Usage / Tenure Profile
+CUST-00361,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00362,0.0012,Low,0.13,Non-Active Account Status
+CUST-00363,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00364,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00365,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-00366,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00367,0.0071,Low,0.88,Non-Active Account Status
+CUST-00368,0.0006,Low,0.07,Non-Active Account Status
+CUST-00369,0.9859,Critical,112.04,Non-Active Account Status
+CUST-00370,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00371,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00372,0.0007,Low,0.08,Low Usage / Tenure Profile
+CUST-00373,0.9999,Critical,114.4,Customer Complaint Flag
+CUST-00374,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00375,0.0084,Low,0.91,Low Usage / Tenure Profile
+CUST-00376,0.0057,Low,0.62,Low Usage / Tenure Profile
+CUST-00377,0.9995,Critical,129.36,Customer Complaint Flag
+CUST-00378,0.9994,Critical,116.27,Customer Complaint Flag
+CUST-00379,0.9967,Critical,114.59,Customer Complaint Flag
+CUST-00380,0.0014,Low,0.17,Low Usage / Tenure Profile
+CUST-00381,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00382,0.9887,Critical,127.95,Non-Active Account Status
+CUST-00383,0.0007,Low,0.09,Low Usage / Tenure Profile
+CUST-00384,0.0014,Low,0.3,Customer Complaint Flag
+CUST-00385,0.0001,Low,0.04,Low Usage / Tenure Profile
+CUST-00386,0.001,Low,0.13,Low Usage / Tenure Profile
+CUST-00387,0.0088,Low,1.08,Non-Active Account Status
+CUST-00388,0.0014,Low,0.18,Low Usage / Tenure Profile
+CUST-00389,0.9947,Critical,367.45,Customer Complaint Flag
+CUST-00390,0.0005,Low,0.07,Low Usage / Tenure Profile
+CUST-00391,0.0697,Low,8.47,Non-Active Account Status
+CUST-00392,0.0113,Low,1.22,Non-Active Account Status
+CUST-00393,0.0006,Low,0.08,Low Usage / Tenure Profile
+CUST-00394,0.0013,Low,0.16,Low Usage / Tenure Profile
+CUST-00395,0.0008,Low,0.08,Low Usage / Tenure Profile
+CUST-00396,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-00397,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00398,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-00399,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00400,0.9864,Critical,114.88,Low Usage / Tenure Profile
+CUST-00401,0.0006,Low,0.07,Low Usage / Tenure Profile
+CUST-00402,0.7303,Critical,94.16,Non-Active Account Status
+CUST-00403,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00404,0.0025,Low,0.26,Low Usage / Tenure Profile
+CUST-00405,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-00406,0.0007,Low,0.09,Low Usage / Tenure Profile
+CUST-00407,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00408,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00409,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00410,0.0007,Low,0.1,Low Usage / Tenure Profile
+CUST-00411,0.0012,Low,0.15,Low Usage / Tenure Profile
+CUST-00412,0.0185,Low,2.25,Non-Active Account Status
+CUST-00413,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-00414,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00415,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00416,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00417,0.0089,Low,0.97,Non-Active Account Status
+CUST-00418,0.0841,Low,10.53,Non-Active Account Status
+CUST-00419,0.9991,Critical,110.0,Customer Complaint Flag
+CUST-00420,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-00421,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00422,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00423,0.9999,Critical,104.98,Customer Complaint Flag
+CUST-00424,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00425,0.9988,Critical,120.64,Customer Complaint Flag
+CUST-00426,0.0014,Low,0.18,Low Usage / Tenure Profile
+CUST-00427,0.9953,Critical,110.6,Non-Active Account Status
+CUST-00428,0.9999,Critical,127.13,Customer Complaint Flag
+CUST-00429,0.9955,Critical,105.9,Non-Active Account Status
+CUST-00430,0.0014,Low,0.18,Low Usage / Tenure Profile
+CUST-00431,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00432,0.9876,Critical,123.55,Non-Active Account Status
+CUST-00433,0.0044,Low,0.54,Low Usage / Tenure Profile
+CUST-00434,0.0004,Low,0.09,Low Usage / Tenure Profile
+CUST-00435,0.0001,Low,0.05,Low Usage / Tenure Profile
+CUST-00436,0.0011,Low,0.12,Low Usage / Tenure Profile
+CUST-00437,0.0106,Low,1.14,Non-Active Account Status
+CUST-00438,0.0015,Low,0.18,Low Usage / Tenure Profile
+CUST-00439,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00440,0.001,Low,0.12,Low Usage / Tenure Profile
+CUST-00441,0.0032,Low,0.41,Non-Active Account Status
+CUST-00442,0.0021,Low,0.23,Non-Active Account Status
+CUST-00443,0.0008,Low,0.1,Low Usage / Tenure Profile
+CUST-00444,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-00445,0.0005,Low,0.06,Low Usage / Tenure Profile
+CUST-00446,0.0002,Low,0.09,Low Usage / Tenure Profile
+CUST-00447,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-00448,0.014,Low,3.11,Low Usage / Tenure Profile
+CUST-00449,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00450,0.998,Critical,120.78,Low Usage / Tenure Profile
+CUST-00451,0.0116,Low,2.27,Low Usage / Tenure Profile
+CUST-00452,0.0536,Low,6.86,Non-Active Account Status
+CUST-00453,0.0003,Low,0.07,Low Usage / Tenure Profile
+CUST-00454,0.0005,Low,0.1,Low Usage / Tenure Profile
+CUST-00455,0.0006,Low,0.12,Low Usage / Tenure Profile
+CUST-00456,0.0004,Low,0.08,Low Usage / Tenure Profile
+CUST-00457,0.0009,Low,0.21,Low Usage / Tenure Profile
+CUST-00458,0.0001,Low,0.06,Low Usage / Tenure Profile
+CUST-00459,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00460,0.0091,Low,2.04,Low Usage / Tenure Profile
+CUST-00461,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-00462,0.0307,Low,3.34,Non-Active Account Status
+CUST-00463,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00464,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00465,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00466,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00467,0.8523,Critical,103.91,Non-Active Account Status
+CUST-00468,0.0714,Low,9.25,Non-Active Account Status
+CUST-00469,0.9831,Critical,106.95,Non-Active Account Status
+CUST-00470,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00471,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00472,0.0003,Low,0.06,Low Usage / Tenure Profile
+CUST-00473,0.9995,Critical,107.95,Customer Complaint Flag
+CUST-00474,0.0,Low,0.02,Low Usage / Tenure Profile
+CUST-00475,0.0009,Low,0.19,Low Usage / Tenure Profile
+CUST-00476,0.001,Low,0.21,Low Usage / Tenure Profile
+CUST-00477,0.9996,Critical,116.05,Customer Complaint Flag
+CUST-00478,0.9998,Critical,120.87,Customer Complaint Flag
+CUST-00479,0.9875,Critical,119.99,Non-Active Account Status
+CUST-00480,0.009,Low,1.93,Low Usage / Tenure Profile
+CUST-00481,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00482,0.9922,Critical,109.72,Non-Active Account Status
+CUST-00483,0.0018,Low,0.41,Low Usage / Tenure Profile
+CUST-00484,0.0003,Low,0.07,Low Usage / Tenure Profile
+CUST-00485,0.0003,Low,0.23,Low Usage / Tenure Profile
+CUST-00486,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-00487,0.9887,Critical,115.98,Customer Complaint Flag
+CUST-00488,0.0007,Low,0.14,Low Usage / Tenure Profile
+CUST-00489,0.0002,Low,0.07,Low Usage / Tenure Profile
+CUST-00490,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00491,0.0028,Low,0.35,Non-Active Account Status
+CUST-00492,0.0041,Low,0.5,Non-Active Account Status
+CUST-00493,0.0006,Low,0.13,Low Usage / Tenure Profile
+CUST-00494,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-00495,0.0004,Low,0.1,Low Usage / Tenure Profile
+CUST-00496,0.0001,Low,0.06,Low Usage / Tenure Profile
+CUST-00497,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00498,0.0008,Low,0.18,Low Usage / Tenure Profile
+CUST-00499,0.0026,Low,0.56,Low Usage / Tenure Profile
+CUST-00500,0.9992,Critical,217.81,Customer Complaint Flag
+CUST-00501,0.003,Low,0.37,Low Usage / Tenure Profile
+CUST-00502,0.9651,Critical,123.62,Non-Active Account Status
+CUST-00503,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00504,0.0012,Low,0.14,Low Usage / Tenure Profile
+CUST-00505,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00506,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00507,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00508,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00509,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00510,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00511,0.0164,Low,1.75,Low Usage / Tenure Profile
+CUST-00512,0.0086,Low,1.09,Non-Active Account Status
+CUST-00513,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-00514,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00515,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00516,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00517,0.046,Low,5.2,Non-Active Account Status
+CUST-00518,0.0767,Low,9.54,Non-Active Account Status
+CUST-00519,0.8374,Critical,88.12,Non-Active Account Status
+CUST-00520,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-00521,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00522,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00523,0.9944,Critical,108.29,Non-Active Account Status
+CUST-00524,0.0006,Low,0.13,Low Usage / Tenure Profile
+CUST-00525,0.9993,Critical,107.92,Customer Complaint Flag
+CUST-00526,0.0008,Low,0.09,Low Usage / Tenure Profile
+CUST-00527,0.9909,Critical,128.84,Non-Active Account Status
+CUST-00528,0.9767,Critical,127.93,Non-Active Account Status
+CUST-00529,0.9953,Critical,124.51,Non-Active Account Status
+CUST-00530,0.0014,Low,0.15,Low Usage / Tenure Profile
+CUST-00531,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00532,0.9941,Critical,122.64,Non-Active Account Status
+CUST-00533,0.0713,Low,8.21,Low Usage / Tenure Profile
+CUST-00534,0.0005,Low,0.06,Low Usage / Tenure Profile
+CUST-00535,0.0002,Low,0.08,Low Usage / Tenure Profile
+CUST-00536,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-00537,0.0048,Low,0.58,Non-Active Account Status
+CUST-00538,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00539,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-00540,0.0007,Low,0.09,Low Usage / Tenure Profile
+CUST-00541,0.0084,Low,1.1,Non-Active Account Status
+CUST-00542,0.0419,Low,5.0,Non-Active Account Status
+CUST-00543,0.0011,Low,0.14,Low Usage / Tenure Profile
+CUST-00544,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00545,0.0011,Low,0.12,Low Usage / Tenure Profile
+CUST-00546,0.0002,Low,0.1,Low Usage / Tenure Profile
+CUST-00547,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00548,0.0194,Low,2.07,Low Usage / Tenure Profile
+CUST-00549,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00550,0.9999,Critical,116.27,Customer Complaint Flag
+CUST-00551,0.0006,Low,0.07,Low Usage / Tenure Profile
+CUST-00552,0.0553,Low,6.02,Non-Active Account Status
+CUST-00553,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00554,0.003,Low,0.38,Low Usage / Tenure Profile
+CUST-00555,0.0004,Low,0.04,Low Usage / Tenure Profile
+CUST-00556,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-00557,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-00558,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00559,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00560,0.0006,Low,0.12,Low Usage / Tenure Profile
+CUST-00561,0.0014,Low,0.15,Low Usage / Tenure Profile
+CUST-00562,0.0316,Low,3.52,Customer Complaint Flag
+CUST-00563,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00564,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-00565,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00566,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00567,0.0043,Low,0.53,Non-Active Account Status
+CUST-00568,0.0015,Low,0.16,Non-Active Account Status
+CUST-00569,0.9809,Critical,112.29,Non-Active Account Status
+CUST-00570,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00571,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00572,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00573,0.9998,Critical,117.52,Customer Complaint Flag
+CUST-00574,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00575,0.0007,Low,0.16,Low Usage / Tenure Profile
+CUST-00576,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00577,0.9998,Critical,128.68,Customer Complaint Flag
+CUST-00578,0.9992,Critical,120.2,Non-Active Account Status
+CUST-00579,0.964,Critical,122.63,Non-Active Account Status
+CUST-00580,0.0021,Low,0.24,Low Usage / Tenure Profile
+CUST-00581,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00582,0.9942,Critical,118.11,Non-Active Account Status
+CUST-00583,0.004,Low,0.78,Low Usage / Tenure Profile
+CUST-00584,0.0003,Low,0.19,Low Usage / Tenure Profile
+CUST-00585,0.0,Low,0.04,Low Usage / Tenure Profile
+CUST-00586,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00587,0.0094,Low,1.03,Non-Active Account Status
+CUST-00588,0.0013,Low,0.15,Low Usage / Tenure Profile
+CUST-00589,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00590,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00591,0.0009,Low,0.12,Non-Active Account Status
+CUST-00592,0.0013,Low,0.15,Non-Active Account Status
+CUST-00593,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00594,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00595,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00596,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00597,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00598,0.0004,Low,0.32,Low Usage / Tenure Profile
+CUST-00599,0.0004,Low,0.09,Low Usage / Tenure Profile
+CUST-00600,0.9863,Critical,220.09,Low Usage / Tenure Profile
+CUST-00601,0.0029,Low,0.34,Low Usage / Tenure Profile
+CUST-00602,0.7798,Critical,97.36,Non-Active Account Status
+CUST-00603,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00604,0.0037,Low,0.46,Low Usage / Tenure Profile
+CUST-00605,0.0008,Low,0.11,Low Usage / Tenure Profile
+CUST-00606,0.0067,Low,0.84,Low Usage / Tenure Profile
+CUST-00607,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00608,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-00609,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00610,0.001,Low,0.12,Low Usage / Tenure Profile
+CUST-00611,0.0975,Low,11.64,Low Usage / Tenure Profile
+CUST-00612,0.0026,Low,0.32,Non-Active Account Status
+CUST-00613,0.0003,Low,0.07,Low Usage / Tenure Profile
+CUST-00614,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00615,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00616,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00617,0.0064,Low,0.8,Non-Active Account Status
+CUST-00618,0.0286,Low,3.26,Non-Active Account Status
+CUST-00619,0.998,Critical,107.9,Customer Complaint Flag
+CUST-00620,0.0004,Low,0.04,Low Usage / Tenure Profile
+CUST-00621,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00622,0.0009,Low,0.11,Low Usage / Tenure Profile
+CUST-00623,0.9979,Critical,130.46,Non-Active Account Status
+CUST-00624,0.0004,Low,0.26,Low Usage / Tenure Profile
+CUST-00625,0.9994,Critical,130.42,Customer Complaint Flag
+CUST-00626,0.0015,Low,0.17,Low Usage / Tenure Profile
+CUST-00627,0.9999,Critical,125.69,Customer Complaint Flag
+CUST-00628,0.9988,Critical,106.97,Non-Active Account Status
+CUST-00629,0.8908,Critical,106.42,Non-Active Account Status
+CUST-00630,0.0015,Low,0.19,Low Usage / Tenure Profile
+CUST-00631,0.0006,Low,0.08,Low Usage / Tenure Profile
+CUST-00632,0.9948,Critical,125.76,Non-Active Account Status
+CUST-00633,0.0714,Low,7.56,Low Usage / Tenure Profile
+CUST-00634,0.0006,Low,0.13,Low Usage / Tenure Profile
+CUST-00635,0.0001,Low,0.04,Low Usage / Tenure Profile
+CUST-00636,0.0007,Low,0.08,Low Usage / Tenure Profile
+CUST-00637,0.0209,Low,2.57,Non-Active Account Status
+CUST-00638,0.0008,Low,0.1,Low Usage / Tenure Profile
+CUST-00639,0.0002,Low,0.08,Low Usage / Tenure Profile
+CUST-00640,0.0009,Low,0.12,Low Usage / Tenure Profile
+CUST-00641,0.0206,Low,2.56,Non-Active Account Status
+CUST-00642,0.0541,Low,6.81,Non-Active Account Status
+CUST-00643,0.0013,Low,0.14,Low Usage / Tenure Profile
+CUST-00644,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-00645,0.0039,Low,0.47,Low Usage / Tenure Profile
+CUST-00646,0.0001,Low,0.05,Low Usage / Tenure Profile
+CUST-00647,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00648,0.0056,Low,1.22,Low Usage / Tenure Profile
+CUST-00649,0.0007,Low,0.09,Low Usage / Tenure Profile
+CUST-00650,0.9999,Critical,105.65,Customer Complaint Flag
+CUST-00651,0.0029,Low,0.33,Low Usage / Tenure Profile
+CUST-00652,0.0638,Low,8.18,Non-Active Account Status
+CUST-00653,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00654,0.0011,Low,0.12,Low Usage / Tenure Profile
+CUST-00655,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-00656,0.0009,Low,0.11,Low Usage / Tenure Profile
+CUST-00657,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-00658,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00659,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00660,0.0009,Low,0.11,Low Usage / Tenure Profile
+CUST-00661,0.0007,Low,0.08,Low Usage / Tenure Profile
+CUST-00662,0.0116,Low,1.49,Customer Complaint Flag
+CUST-00663,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00664,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00665,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-00666,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00667,0.0357,Low,4.5,Non-Active Account Status
+CUST-00668,0.0277,Low,3.63,Non-Active Account Status
+CUST-00669,0.7945,Critical,89.53,Non-Active Account Status
+CUST-00670,0.0007,Low,0.08,Low Usage / Tenure Profile
+CUST-00671,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00672,0.0008,Low,0.09,Low Usage / Tenure Profile
+CUST-00673,0.9999,Critical,131.03,Customer Complaint Flag
+CUST-00674,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-00675,0.9853,Critical,118.71,Low Usage / Tenure Profile
+CUST-00676,0.0041,Low,0.47,Low Usage / Tenure Profile
+CUST-00677,0.9999,Critical,128.87,Customer Complaint Flag
+CUST-00678,0.9999,Critical,117.89,Customer Complaint Flag
+CUST-00679,0.9903,Critical,107.37,Non-Active Account Status
+CUST-00680,0.0047,Low,0.54,Low Usage / Tenure Profile
+CUST-00681,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00682,0.9984,Critical,109.99,Non-Active Account Status
+CUST-00683,0.1491,Low,15.71,Low Usage / Tenure Profile
+CUST-00684,0.0004,Low,0.09,Low Usage / Tenure Profile
+CUST-00685,0.0002,Low,0.08,Low Usage / Tenure Profile
+CUST-00686,0.0054,Low,0.62,Low Usage / Tenure Profile
+CUST-00687,0.0057,Low,0.66,Non-Active Account Status
+CUST-00688,0.0016,Low,0.21,Low Usage / Tenure Profile
+CUST-00689,0.989,Critical,421.55,Customer Complaint Flag
+CUST-00690,0.0007,Low,0.09,Low Usage / Tenure Profile
+CUST-00691,0.0008,Low,0.09,Non-Active Account Status
+CUST-00692,0.0177,Low,2.28,Non-Active Account Status
+CUST-00693,0.0005,Low,0.05,Low Usage / Tenure Profile
+CUST-00694,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-00695,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-00696,0.0002,Low,0.06,Low Usage / Tenure Profile
+CUST-00697,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00698,0.0005,Low,0.11,Low Usage / Tenure Profile
+CUST-00699,0.0006,Low,0.07,Low Usage / Tenure Profile
+CUST-00700,0.9968,Critical,112.38,Low Usage / Tenure Profile
+CUST-00701,0.0008,Low,0.09,Low Usage / Tenure Profile
+CUST-00702,0.12,Low,13.6,Non-Active Account Status
+CUST-00703,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00704,0.0008,Low,0.11,Low Usage / Tenure Profile
+CUST-00705,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00706,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00707,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00708,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00709,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00710,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00711,0.0039,Low,0.52,Low Usage / Tenure Profile
+CUST-00712,0.002,Low,0.24,Non-Active Account Status
+CUST-00713,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00714,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00715,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00716,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00717,0.016,Low,1.91,Non-Active Account Status
+CUST-00718,0.0117,Low,1.26,Non-Active Account Status
+CUST-00719,0.8374,Critical,102.14,Non-Active Account Status
+CUST-00720,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-00721,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00722,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00723,0.9988,Critical,105.71,Non-Active Account Status
+CUST-00724,0.0001,Low,0.08,Low Usage / Tenure Profile
+CUST-00725,0.9847,Critical,105.93,Low Usage / Tenure Profile
+CUST-00726,0.0015,Low,0.16,Low Usage / Tenure Profile
+CUST-00727,0.9998,Critical,111.33,Customer Complaint Flag
+CUST-00728,0.9969,Critical,106.29,Non-Active Account Status
+CUST-00729,0.9953,Critical,116.27,Non-Active Account Status
+CUST-00730,0.0071,Low,0.84,Low Usage / Tenure Profile
+CUST-00731,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00732,0.9935,Critical,105.51,Non-Active Account Status
+CUST-00733,0.0278,Low,2.99,Low Usage / Tenure Profile
+CUST-00734,0.0002,Low,0.05,Low Usage / Tenure Profile
+CUST-00735,0.0002,Low,0.06,Low Usage / Tenure Profile
+CUST-00736,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00737,0.0042,Low,0.47,Non-Active Account Status
+CUST-00738,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-00739,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00740,0.0011,Low,0.12,Low Usage / Tenure Profile
+CUST-00741,0.0065,Low,0.69,Non-Active Account Status
+CUST-00742,0.0056,Low,0.6,Non-Active Account Status
+CUST-00743,0.0007,Low,0.09,Low Usage / Tenure Profile
+CUST-00744,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00745,0.0033,Low,0.39,Low Usage / Tenure Profile
+CUST-00746,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-00747,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00748,0.0294,Low,6.29,Low Usage / Tenure Profile
+CUST-00749,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-00750,0.9963,Critical,126.49,Low Usage / Tenure Profile
+CUST-00751,0.0099,Low,1.11,Low Usage / Tenure Profile
+CUST-00752,0.0279,Low,3.16,Non-Active Account Status
+CUST-00753,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00754,0.0025,Low,0.29,Low Usage / Tenure Profile
+CUST-00755,0.0006,Low,0.07,Low Usage / Tenure Profile
+CUST-00756,0.0126,Low,1.4,Low Usage / Tenure Profile
+CUST-00757,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00758,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00759,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00760,0.0027,Low,0.31,Low Usage / Tenure Profile
+CUST-00761,0.0416,Low,5.14,Low Usage / Tenure Profile
+CUST-00762,0.0753,Low,8.19,Customer Complaint Flag
+CUST-00763,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00764,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00765,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-00766,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00767,0.0245,Low,2.69,Non-Active Account Status
+CUST-00768,0.0063,Low,0.67,Non-Active Account Status
+CUST-00769,0.8286,Critical,89.29,Non-Active Account Status
+CUST-00770,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-00771,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00772,0.0007,Low,0.08,Low Usage / Tenure Profile
+CUST-00773,0.9999,Critical,120.35,Customer Complaint Flag
+CUST-00774,0.0004,Low,0.1,Low Usage / Tenure Profile
+CUST-00775,0.9602,Critical,100.82,Low Usage / Tenure Profile
+CUST-00776,0.0013,Low,0.17,Low Usage / Tenure Profile
+CUST-00777,0.9999,Critical,121.13,Customer Complaint Flag
+CUST-00778,0.9999,Critical,109.13,Customer Complaint Flag
+CUST-00779,0.9966,Critical,124.73,Customer Complaint Flag
+CUST-00780,0.0012,Low,0.16,Low Usage / Tenure Profile
+CUST-00781,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-00782,0.9911,Critical,127.85,Non-Active Account Status
+CUST-00783,0.0185,Low,2.16,Low Usage / Tenure Profile
+CUST-00784,0.0003,Low,0.07,Low Usage / Tenure Profile
+CUST-00785,0.0001,Low,0.04,Low Usage / Tenure Profile
+CUST-00786,0.0014,Low,0.17,Low Usage / Tenure Profile
+CUST-00787,0.0024,Low,0.31,Non-Active Account Status
+CUST-00788,0.0026,Low,0.29,Low Usage / Tenure Profile
+CUST-00789,0.0,Low,0.02,Low Usage / Tenure Profile
+CUST-00790,0.003,Low,0.36,Low Usage / Tenure Profile
+CUST-00791,0.0016,Low,0.18,Non-Active Account Status
+CUST-00792,0.0247,Low,2.86,Non-Active Account Status
+CUST-00793,0.0008,Low,0.09,Low Usage / Tenure Profile
+CUST-00794,0.0007,Low,0.08,Low Usage / Tenure Profile
+CUST-00795,0.0026,Low,0.27,Low Usage / Tenure Profile
+CUST-00796,0.0003,Low,0.11,Low Usage / Tenure Profile
+CUST-00797,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-00798,0.0066,Low,1.32,Low Usage / Tenure Profile
+CUST-00799,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-00800,0.9964,Critical,122.97,Low Usage / Tenure Profile
+CUST-00801,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-00802,0.0688,Low,7.79,Non-Active Account Status
+CUST-00803,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00804,0.0006,Low,0.07,Low Usage / Tenure Profile
+CUST-00805,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00806,0.0003,Low,0.06,Low Usage / Tenure Profile
+CUST-00807,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-00808,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00809,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00810,0.0002,Low,0.05,Low Usage / Tenure Profile
+CUST-00811,0.0007,Low,0.07,Low Usage / Tenure Profile
+CUST-00812,0.0026,Low,0.27,Customer Complaint Flag
+CUST-00813,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-00814,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00815,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00816,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00817,0.0006,Low,0.08,Non-Active Account Status
+CUST-00818,0.0015,Low,0.18,Non-Active Account Status
+CUST-00819,0.8329,Critical,100.94,Non-Active Account Status
+CUST-00820,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00821,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00822,0.0003,Low,0.07,Low Usage / Tenure Profile
+CUST-00823,0.9998,Critical,112.6,Customer Complaint Flag
+CUST-00824,0.0001,Low,0.08,Low Usage / Tenure Profile
+CUST-00825,0.0009,Low,0.21,Low Usage / Tenure Profile
+CUST-00826,0.0007,Low,0.07,Low Usage / Tenure Profile
+CUST-00827,0.993,Critical,119.64,Non-Active Account Status
+CUST-00828,0.9942,Critical,110.3,Customer Complaint Flag
+CUST-00829,0.986,Critical,126.01,Non-Active Account Status
+CUST-00830,0.0008,Low,0.09,Low Usage / Tenure Profile
+CUST-00831,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00832,0.9901,Critical,118.22,Non-Active Account Status
+CUST-00833,0.0007,Low,0.15,Low Usage / Tenure Profile
+CUST-00834,0.0002,Low,0.05,Low Usage / Tenure Profile
+CUST-00835,0.0,Low,0.04,Low Usage / Tenure Profile
+CUST-00836,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00837,0.0498,Low,6.21,Non-Active Account Status
+CUST-00838,0.0004,Low,0.06,Low Usage / Tenure Profile
+CUST-00839,0.9943,Critical,394.16,Customer Complaint Flag
+CUST-00840,0.0004,Low,0.04,Low Usage / Tenure Profile
+CUST-00841,0.7504,Critical,78.93,Non-Active Account Status
+CUST-00842,0.0642,Low,8.08,Non-Active Account Status
+CUST-00843,0.0008,Low,0.1,Low Usage / Tenure Profile
+CUST-00844,0.0005,Low,0.06,Low Usage / Tenure Profile
+CUST-00845,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-00846,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-00847,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00848,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-00849,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00850,0.9999,Critical,239.61,Customer Complaint Flag
+CUST-00851,0.0273,Low,2.99,Low Usage / Tenure Profile
+CUST-00852,0.0251,Low,2.76,Non-Active Account Status
+CUST-00853,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00854,0.0038,Low,0.49,Low Usage / Tenure Profile
+CUST-00855,0.0017,Low,0.19,Low Usage / Tenure Profile
+CUST-00856,0.0007,Low,0.14,Low Usage / Tenure Profile
+CUST-00857,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-00858,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00859,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00860,0.013,Low,2.85,Low Usage / Tenure Profile
+CUST-00861,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-00862,0.0178,Low,2.21,Non-Active Account Status
+CUST-00863,0.0013,Low,0.29,Customer Complaint Flag
+CUST-00864,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00865,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00866,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00867,0.0711,Low,9.07,Non-Active Account Status
+CUST-00868,0.0459,Low,5.78,Non-Active Account Status
+CUST-00869,0.9845,Critical,105.85,Non-Active Account Status
+CUST-00870,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00871,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00872,0.0003,Low,0.06,Low Usage / Tenure Profile
+CUST-00873,0.9986,Critical,130.38,Customer Complaint Flag
+CUST-00874,0.0,Low,0.03,Low Usage / Tenure Profile
+CUST-00875,0.0024,Low,0.55,Low Usage / Tenure Profile
+CUST-00876,0.0011,Low,0.15,Low Usage / Tenure Profile
+CUST-00877,0.9968,Critical,114.83,Customer Complaint Flag
+CUST-00878,0.9996,Critical,113.17,Customer Complaint Flag
+CUST-00879,0.966,Critical,116.74,Non-Active Account Status
+CUST-00880,0.0071,Low,0.86,Low Usage / Tenure Profile
+CUST-00881,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00882,0.9998,Critical,120.63,Customer Complaint Flag
+CUST-00883,0.0023,Low,0.54,Low Usage / Tenure Profile
+CUST-00884,0.0019,Low,0.41,Customer Complaint Flag
+CUST-00885,0.0024,Low,1.67,Customer Complaint Flag
+CUST-00886,0.0014,Low,0.16,Low Usage / Tenure Profile
+CUST-00887,0.0015,Low,0.18,Non-Active Account Status
+CUST-00888,0.0005,Low,0.05,Low Usage / Tenure Profile
+CUST-00889,0.0,Low,0.02,Low Usage / Tenure Profile
+CUST-00890,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00891,0.0175,Low,2.0,Non-Active Account Status
+CUST-00892,0.0019,Low,0.25,Non-Active Account Status
+CUST-00893,0.0015,Low,0.16,Low Usage / Tenure Profile
+CUST-00894,0.0007,Low,0.08,Low Usage / Tenure Profile
+CUST-00895,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-00896,0.0001,Low,0.04,Low Usage / Tenure Profile
+CUST-00897,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00898,0.0006,Low,0.41,Low Usage / Tenure Profile
+CUST-00899,0.0015,Low,0.3,Low Usage / Tenure Profile
+CUST-00900,0.9897,Critical,216.16,Low Usage / Tenure Profile
+CUST-00901,0.0115,Low,1.35,Low Usage / Tenure Profile
+CUST-00902,0.7798,Critical,87.07,Non-Active Account Status
+CUST-00903,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00904,0.0019,Low,0.23,Low Usage / Tenure Profile
+CUST-00905,0.001,Low,0.13,Low Usage / Tenure Profile
+CUST-00906,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00907,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00908,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00909,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00910,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00911,0.0402,Low,5.03,Low Usage / Tenure Profile
+CUST-00912,0.0168,Low,2.14,Non-Active Account Status
+CUST-00913,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00914,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00915,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00916,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00917,0.067,Low,7.15,Non-Active Account Status
+CUST-00918,0.8374,Critical,90.84,Non-Active Account Status
+CUST-00919,0.7303,Critical,82.42,Non-Active Account Status
+CUST-00920,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-00921,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00922,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-00923,0.9984,Critical,120.88,Non-Active Account Status
+CUST-00924,0.0002,Low,0.05,Low Usage / Tenure Profile
+CUST-00925,0.9946,Critical,108.61,Low Usage / Tenure Profile
+CUST-00926,0.0016,Low,0.18,Low Usage / Tenure Profile
+CUST-00927,0.9998,Critical,109.06,Customer Complaint Flag
+CUST-00928,0.9893,Critical,125.84,Non-Active Account Status
+CUST-00929,0.9973,Critical,119.86,Non-Active Account Status
+CUST-00930,0.0027,Low,0.33,Low Usage / Tenure Profile
+CUST-00931,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-00932,0.9959,Critical,114.13,Non-Active Account Status
+CUST-00933,0.0078,Low,0.9,Low Usage / Tenure Profile
+CUST-00934,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-00935,0.0001,Low,0.04,Low Usage / Tenure Profile
+CUST-00936,0.0006,Low,0.06,Low Usage / Tenure Profile
+CUST-00937,0.009,Low,1.16,Non-Active Account Status
+CUST-00938,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00939,0.0002,Low,0.07,Low Usage / Tenure Profile
+CUST-00940,0.0004,Low,0.04,Low Usage / Tenure Profile
+CUST-00941,0.0914,Low,10.22,Non-Active Account Status
+CUST-00942,0.0117,Low,1.49,Non-Active Account Status
+CUST-00943,0.0012,Low,0.13,Low Usage / Tenure Profile
+CUST-00944,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00945,0.0009,Low,0.1,Low Usage / Tenure Profile
+CUST-00946,0.0005,Low,0.21,Low Usage / Tenure Profile
+CUST-00947,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00948,0.014,Low,3.27,Low Usage / Tenure Profile
+CUST-00949,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-00950,0.9931,Critical,112.97,Low Usage / Tenure Profile
+CUST-00951,0.0009,Low,0.1,Low Usage / Tenure Profile
+CUST-00952,0.0505,Low,5.63,Non-Active Account Status
+CUST-00953,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00954,0.0012,Low,0.13,Low Usage / Tenure Profile
+CUST-00955,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00956,0.001,Low,0.12,Low Usage / Tenure Profile
+CUST-00957,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-00958,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00959,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00960,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-00961,0.001,Low,0.12,Low Usage / Tenure Profile
+CUST-00962,0.0037,Low,0.43,Customer Complaint Flag
+CUST-00963,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00964,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-00965,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-00966,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00967,0.7976,Critical,103.61,Non-Active Account Status
+CUST-00968,0.0403,Low,4.4,Non-Active Account Status
+CUST-00969,0.8374,Critical,99.98,Non-Active Account Status
+CUST-00970,0.0004,Low,0.04,Low Usage / Tenure Profile
+CUST-00971,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00972,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-00973,0.9992,Critical,107.91,Non-Active Account Status
+CUST-00974,0.0025,Low,0.58,Customer Complaint Flag
+CUST-00975,0.9925,Critical,112.49,Low Usage / Tenure Profile
+CUST-00976,0.0023,Low,0.28,Low Usage / Tenure Profile
+CUST-00977,0.9999,Critical,117.05,Customer Complaint Flag
+CUST-00978,0.9994,Critical,115.31,Non-Active Account Status
+CUST-00979,0.9855,Critical,117.07,Non-Active Account Status
+CUST-00980,0.0027,Low,0.3,Low Usage / Tenure Profile
+CUST-00981,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-00982,0.9979,Critical,126.09,Non-Active Account Status
+CUST-00983,0.0044,Low,0.55,Low Usage / Tenure Profile
+CUST-00984,0.0003,Low,0.07,Low Usage / Tenure Profile
+CUST-00985,0.0002,Low,0.07,Low Usage / Tenure Profile
+CUST-00986,0.0011,Low,0.14,Low Usage / Tenure Profile
+CUST-00987,0.0039,Low,0.44,Non-Active Account Status
+CUST-00988,0.0014,Low,0.15,Low Usage / Tenure Profile
+CUST-00989,0.984,Critical,383.29,Customer Complaint Flag
+CUST-00990,0.0008,Low,0.11,Low Usage / Tenure Profile
+CUST-00991,0.0019,Low,0.23,Non-Active Account Status
+CUST-00992,0.6934,High,86.37,Non-Active Account Status
+CUST-00993,0.0012,Low,0.15,Low Usage / Tenure Profile
+CUST-00994,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-00995,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-00996,0.0001,Low,0.05,Low Usage / Tenure Profile
+CUST-00997,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-00998,0.001,Low,0.19,Low Usage / Tenure Profile
+CUST-00999,0.0003,Low,0.05,Low Usage / Tenure Profile
+CUST-01000,0.9989,Critical,112.14,Low Usage / Tenure Profile
+CUST-01001,0.0009,Low,0.09,Low Usage / Tenure Profile
+CUST-01002,0.0505,Low,5.91,Non-Active Account Status
+CUST-01003,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01004,0.0012,Low,0.13,Low Usage / Tenure Profile
+CUST-01005,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01006,0.001,Low,0.11,Low Usage / Tenure Profile
+CUST-01007,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-01008,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01009,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01010,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-01011,0.001,Low,0.12,Low Usage / Tenure Profile
+CUST-01012,0.0037,Low,0.45,Customer Complaint Flag
+CUST-01013,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-01014,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01015,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-01016,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01017,0.7976,Critical,97.82,Non-Active Account Status
+CUST-01018,0.0403,Low,5.13,Non-Active Account Status
+CUST-01019,0.8374,Critical,88.73,Non-Active Account Status
+CUST-01020,0.0004,Low,0.04,Low Usage / Tenure Profile
+CUST-01021,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01022,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-01023,1.0,Critical,130.85,Customer Complaint Flag
+CUST-01024,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-01025,0.9997,Critical,122.13,Customer Complaint Flag
+CUST-01026,0.0023,Low,0.26,Low Usage / Tenure Profile
+CUST-01027,0.9985,Critical,129.52,Non-Active Account Status
+CUST-01028,0.9994,Critical,114.41,Non-Active Account Status
+CUST-01029,0.9855,Critical,122.45,Non-Active Account Status
+CUST-01030,0.0027,Low,0.31,Low Usage / Tenure Profile
+CUST-01031,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01032,0.9979,Critical,123.52,Non-Active Account Status
+CUST-01033,0.0044,Low,0.52,Low Usage / Tenure Profile
+CUST-01034,0.0019,Low,0.44,Customer Complaint Flag
+CUST-01035,0.0002,Low,0.08,Low Usage / Tenure Profile
+CUST-01036,0.0011,Low,0.13,Low Usage / Tenure Profile
+CUST-01037,0.0039,Low,0.44,Non-Active Account Status
+CUST-01038,0.0014,Low,0.17,Low Usage / Tenure Profile
+CUST-01039,0.0001,Low,0.05,Low Usage / Tenure Profile
+CUST-01040,0.0008,Low,0.09,Low Usage / Tenure Profile
+CUST-01041,0.0019,Low,0.2,Non-Active Account Status
+CUST-01042,0.6934,High,84.87,Non-Active Account Status
+CUST-01043,0.0012,Low,0.15,Low Usage / Tenure Profile
+CUST-01044,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01045,0.0004,Low,0.04,Low Usage / Tenure Profile
+CUST-01046,0.0001,Low,0.05,Low Usage / Tenure Profile
+CUST-01047,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01048,0.001,Low,0.23,Low Usage / Tenure Profile
+CUST-01049,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-01050,1.0,Critical,111.36,Customer Complaint Flag
+CUST-01051,0.0037,Low,0.46,Low Usage / Tenure Profile
+CUST-01052,0.8374,Critical,90.69,Non-Active Account Status
+CUST-01053,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01054,0.0016,Low,0.17,Low Usage / Tenure Profile
+CUST-01055,0.0004,Low,0.04,Low Usage / Tenure Profile
+CUST-01056,0.0026,Low,0.32,Low Usage / Tenure Profile
+CUST-01057,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01058,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01059,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01060,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-01061,0.0057,Low,0.75,Low Usage / Tenure Profile
+CUST-01062,0.0067,Low,0.81,Non-Active Account Status
+CUST-01063,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01064,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01065,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01066,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01067,0.0082,Low,0.94,Non-Active Account Status
+CUST-01068,0.0292,Low,3.58,Non-Active Account Status
+CUST-01069,0.8908,Critical,93.96,Non-Active Account Status
+CUST-01070,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-01071,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01072,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-01073,0.9991,Critical,116.41,Non-Active Account Status
+CUST-01074,0.0003,Low,0.08,Low Usage / Tenure Profile
+CUST-01075,0.9999,Critical,127.24,Customer Complaint Flag
+CUST-01076,0.0017,Low,0.19,Low Usage / Tenure Profile
+CUST-01077,0.9956,Critical,118.64,Non-Active Account Status
+CUST-01078,0.9989,Critical,117.59,Non-Active Account Status
+CUST-01079,0.9999,Critical,121.42,Customer Complaint Flag
+CUST-01080,0.0012,Low,0.14,Low Usage / Tenure Profile
+CUST-01081,0.0004,Low,0.04,Low Usage / Tenure Profile
+CUST-01082,0.9986,Critical,128.64,Non-Active Account Status
+CUST-01083,0.0077,Low,0.99,Low Usage / Tenure Profile
+CUST-01084,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-01085,0.0001,Low,0.05,Low Usage / Tenure Profile
+CUST-01086,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-01087,0.0015,Low,0.18,Non-Active Account Status
+CUST-01088,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-01089,0.976,Critical,392.27,Customer Complaint Flag
+CUST-01090,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-01091,0.0014,Low,0.16,Non-Active Account Status
+CUST-01092,0.0185,Low,2.25,Non-Active Account Status
+CUST-01093,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-01094,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-01095,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-01096,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-01097,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-01098,0.0012,Low,0.29,Low Usage / Tenure Profile
+CUST-01099,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-01100,0.9999,Critical,109.25,Customer Complaint Flag
+CUST-01101,0.0073,Low,0.77,Low Usage / Tenure Profile
+CUST-01102,0.0748,Low,8.5,Low Usage / Tenure Profile
+CUST-01103,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01104,0.0006,Low,0.08,Low Usage / Tenure Profile
+CUST-01105,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01106,0.0004,Low,0.06,Low Usage / Tenure Profile
+CUST-01107,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01108,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01109,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01110,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01111,0.0191,Low,2.08,Low Usage / Tenure Profile
+CUST-01112,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-01113,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-01114,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01115,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-01116,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01117,0.0114,Low,1.24,Low Usage / Tenure Profile
+CUST-01118,0.0015,Low,0.19,Low Usage / Tenure Profile
+CUST-01119,0.9038,Critical,101.19,Low Usage / Tenure Profile
+CUST-01120,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-01121,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01122,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-01123,0.9999,Critical,126.71,Customer Complaint Flag
+CUST-01124,0.0005,Low,0.1,Low Usage / Tenure Profile
+CUST-01125,0.9997,Critical,115.94,Customer Complaint Flag
+CUST-01126,0.0017,Low,0.2,Low Usage / Tenure Profile
+CUST-01127,0.0155,Low,1.82,Low Usage / Tenure Profile
+CUST-01128,0.9996,Critical,122.83,Customer Complaint Flag
+CUST-01129,0.9241,Critical,112.72,Low Usage / Tenure Profile
+CUST-01130,0.0039,Low,0.51,Low Usage / Tenure Profile
+CUST-01131,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01132,0.979,Critical,115.96,Low Usage / Tenure Profile
+CUST-01133,0.0355,Low,3.81,Low Usage / Tenure Profile
+CUST-01134,0.0002,Low,0.05,Low Usage / Tenure Profile
+CUST-01135,0.0001,Low,0.07,Low Usage / Tenure Profile
+CUST-01136,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01137,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01138,0.0012,Low,0.14,Low Usage / Tenure Profile
+CUST-01139,0.2483,Low,90.25,Customer Complaint Flag
+CUST-01140,0.0007,Low,0.09,Low Usage / Tenure Profile
+CUST-01141,0.0047,Low,0.54,Low Usage / Tenure Profile
+CUST-01142,0.0051,Low,0.64,Low Usage / Tenure Profile
+CUST-01143,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-01144,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01145,0.0015,Low,0.17,Low Usage / Tenure Profile
+CUST-01146,0.0011,Low,0.43,Customer Complaint Flag
+CUST-01147,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01148,0.0024,Low,0.56,Low Usage / Tenure Profile
+CUST-01149,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01150,0.9999,Critical,128.27,Customer Complaint Flag
+CUST-01151,0.0014,Low,0.15,Low Usage / Tenure Profile
+CUST-01152,0.8908,Critical,113.95,Non-Active Account Status
+CUST-01153,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01154,0.0018,Low,0.19,Low Usage / Tenure Profile
+CUST-01155,0.0005,Low,0.06,Low Usage / Tenure Profile
+CUST-01156,0.0053,Low,0.57,Low Usage / Tenure Profile
+CUST-01157,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01158,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01159,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01160,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01161,0.0116,Low,1.23,Low Usage / Tenure Profile
+CUST-01162,0.0063,Low,0.77,Non-Active Account Status
+CUST-01163,0.0006,Low,0.08,Low Usage / Tenure Profile
+CUST-01164,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01165,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01166,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01167,0.0085,Low,1.08,Non-Active Account Status
+CUST-01168,0.0362,Low,4.31,Non-Active Account Status
+CUST-01169,0.8035,Critical,101.53,Non-Active Account Status
+CUST-01170,0.0004,Low,0.04,Low Usage / Tenure Profile
+CUST-01171,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01172,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01173,0.9934,Critical,110.92,Non-Active Account Status
+CUST-01174,0.0003,Low,0.06,Low Usage / Tenure Profile
+CUST-01175,0.9997,Critical,118.04,Customer Complaint Flag
+CUST-01176,0.0011,Low,0.14,Low Usage / Tenure Profile
+CUST-01177,0.9999,Critical,117.04,Customer Complaint Flag
+CUST-01178,0.9935,Critical,113.8,Non-Active Account Status
+CUST-01179,0.9986,Critical,110.48,Customer Complaint Flag
+CUST-01180,0.0018,Low,0.2,Low Usage / Tenure Profile
+CUST-01181,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-01182,0.9833,Critical,106.2,Non-Active Account Status
+CUST-01183,0.0273,Low,2.93,Low Usage / Tenure Profile
+CUST-01184,0.0004,Low,0.04,Low Usage / Tenure Profile
+CUST-01185,0.0001,Low,0.04,Low Usage / Tenure Profile
+CUST-01186,0.0007,Low,0.09,Low Usage / Tenure Profile
+CUST-01187,0.0034,Low,0.39,Non-Active Account Status
+CUST-01188,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-01189,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-01190,0.0005,Low,0.06,Low Usage / Tenure Profile
+CUST-01191,0.0067,Low,0.78,Non-Active Account Status
+CUST-01192,0.0021,Low,0.24,Non-Active Account Status
+CUST-01193,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-01194,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-01195,0.0015,Low,0.19,Low Usage / Tenure Profile
+CUST-01196,0.0005,Low,0.2,Low Usage / Tenure Profile
+CUST-01197,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01198,0.0056,Low,0.68,Low Usage / Tenure Profile
+CUST-01199,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-01200,0.9999,Critical,124.13,Customer Complaint Flag
+CUST-01201,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01202,0.0287,Low,3.42,Non-Active Account Status
+CUST-01203,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-01204,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-01205,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01206,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01207,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01208,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01209,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01210,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01211,0.0019,Low,0.23,Low Usage / Tenure Profile
+CUST-01212,0.0016,Low,0.2,Non-Active Account Status
+CUST-01213,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-01214,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01215,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01216,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01217,0.0273,Low,3.09,Non-Active Account Status
+CUST-01218,0.0087,Low,1.04,Non-Active Account Status
+CUST-01219,0.9918,Critical,121.64,Non-Active Account Status
+CUST-01220,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01221,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01222,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01223,0.999,Critical,128.21,Non-Active Account Status
+CUST-01224,0.0003,Low,0.22,Low Usage / Tenure Profile
+CUST-01225,0.8209,Critical,89.79,Low Usage / Tenure Profile
+CUST-01226,0.0021,Low,0.27,Low Usage / Tenure Profile
+CUST-01227,0.9999,Critical,117.16,Customer Complaint Flag
+CUST-01228,0.9993,Critical,117.28,Non-Active Account Status
+CUST-01229,0.9963,Critical,128.94,Non-Active Account Status
+CUST-01230,0.0016,Low,0.18,Low Usage / Tenure Profile
+CUST-01231,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01232,1.0,Critical,120.23,Customer Complaint Flag
+CUST-01233,0.0088,Low,0.97,Low Usage / Tenure Profile
+CUST-01234,0.0002,Low,0.05,Low Usage / Tenure Profile
+CUST-01235,0.0001,Low,0.04,Low Usage / Tenure Profile
+CUST-01236,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01237,0.0029,Low,0.32,Non-Active Account Status
+CUST-01238,0.0009,Low,0.1,Low Usage / Tenure Profile
+CUST-01239,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01240,0.0008,Low,0.09,Low Usage / Tenure Profile
+CUST-01241,0.0216,Low,2.75,Non-Active Account Status
+CUST-01242,0.3956,Medium,44.81,Non-Active Account Status
+CUST-01243,0.0006,Low,0.07,Low Usage / Tenure Profile
+CUST-01244,0.0004,Low,0.04,Low Usage / Tenure Profile
+CUST-01245,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01246,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01247,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01248,0.0003,Low,0.06,Low Usage / Tenure Profile
+CUST-01249,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01250,0.9998,Critical,129.21,Customer Complaint Flag
+CUST-01251,0.0023,Low,0.25,Low Usage / Tenure Profile
+CUST-01252,0.8035,Critical,86.54,Non-Active Account Status
+CUST-01253,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01254,0.002,Low,0.24,Low Usage / Tenure Profile
+CUST-01255,0.0004,Low,0.04,Low Usage / Tenure Profile
+CUST-01256,0.0045,Low,0.57,Low Usage / Tenure Profile
+CUST-01257,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01258,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01259,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01260,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-01261,0.0224,Low,2.37,Low Usage / Tenure Profile
+CUST-01262,0.0069,Low,0.79,Non-Active Account Status
+CUST-01263,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-01264,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01265,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01266,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01267,0.0119,Low,1.3,Non-Active Account Status
+CUST-01268,0.0712,Low,9.3,Non-Active Account Status
+CUST-01269,0.5771,High,68.08,Non-Active Account Status
+CUST-01270,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-01271,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01272,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-01273,0.991,Critical,114.28,Non-Active Account Status
+CUST-01274,0.0003,Low,0.07,Low Usage / Tenure Profile
+CUST-01275,0.9977,Critical,107.99,Low Usage / Tenure Profile
+CUST-01276,0.0007,Low,0.08,Low Usage / Tenure Profile
+CUST-01277,0.9999,Critical,109.91,Customer Complaint Flag
+CUST-01278,0.9938,Critical,106.91,Non-Active Account Status
+CUST-01279,0.9718,Critical,124.02,Non-Active Account Status
+CUST-01280,0.0018,Low,0.22,Low Usage / Tenure Profile
+CUST-01281,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01282,0.9993,Critical,115.54,Customer Complaint Flag
+CUST-01283,0.03,Low,3.48,Low Usage / Tenure Profile
+CUST-01284,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-01285,0.0002,Low,0.1,Low Usage / Tenure Profile
+CUST-01286,0.0008,Low,0.1,Low Usage / Tenure Profile
+CUST-01287,0.0026,Low,0.3,Non-Active Account Status
+CUST-01288,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01289,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-01290,0.0004,Low,0.04,Low Usage / Tenure Profile
+CUST-01291,0.0036,Low,0.42,Non-Active Account Status
+CUST-01292,0.017,Low,2.08,Non-Active Account Status
+CUST-01293,0.001,Low,0.12,Low Usage / Tenure Profile
+CUST-01294,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01295,0.0251,Low,2.86,Low Usage / Tenure Profile
+CUST-01296,0.0009,Low,0.37,Low Usage / Tenure Profile
+CUST-01297,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-01298,0.0178,Low,1.94,Low Usage / Tenure Profile
+CUST-01299,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-01300,0.997,Critical,114.73,Low Usage / Tenure Profile
+CUST-01301,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01302,0.007,Low,0.84,Non-Active Account Status
+CUST-01303,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01304,0.0009,Low,0.1,Low Usage / Tenure Profile
+CUST-01305,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01306,0.0005,Low,0.06,Low Usage / Tenure Profile
+CUST-01307,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-01308,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-01309,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01310,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-01311,0.0025,Low,0.29,Low Usage / Tenure Profile
+CUST-01312,0.0018,Low,0.23,Customer Complaint Flag
+CUST-01313,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-01314,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01315,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01316,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01317,0.0034,Low,0.41,Non-Active Account Status
+CUST-01318,0.0051,Low,0.53,Non-Active Account Status
+CUST-01319,0.8458,Critical,105.2,Non-Active Account Status
+CUST-01320,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01321,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01322,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01323,0.9999,Critical,104.99,Customer Complaint Flag
+CUST-01324,0.0024,Low,1.93,Customer Complaint Flag
+CUST-01325,0.0994,Low,11.29,Low Usage / Tenure Profile
+CUST-01326,0.0015,Low,0.2,Low Usage / Tenure Profile
+CUST-01327,0.9997,Critical,114.63,Customer Complaint Flag
+CUST-01328,0.988,Critical,118.26,Non-Active Account Status
+CUST-01329,0.7216,Critical,80.79,Non-Active Account Status
+CUST-01330,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01331,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01332,0.9996,Critical,117.85,Customer Complaint Flag
+CUST-01333,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-01334,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-01335,0.0001,Low,0.05,Low Usage / Tenure Profile
+CUST-01336,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-01337,0.002,Low,0.22,Non-Active Account Status
+CUST-01338,0.001,Low,0.12,Low Usage / Tenure Profile
+CUST-01339,0.0001,Low,0.05,Low Usage / Tenure Profile
+CUST-01340,0.0008,Low,0.09,Low Usage / Tenure Profile
+CUST-01341,0.6214,High,66.82,Non-Active Account Status
+CUST-01342,0.015,Low,1.89,Non-Active Account Status
+CUST-01343,0.0018,Low,0.21,Low Usage / Tenure Profile
+CUST-01344,0.001,Low,0.12,Low Usage / Tenure Profile
+CUST-01345,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-01346,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-01347,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01348,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-01349,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01350,0.9874,Critical,106.64,Low Usage / Tenure Profile
+CUST-01351,0.0013,Low,0.16,Low Usage / Tenure Profile
+CUST-01352,0.5771,High,73.2,Non-Active Account Status
+CUST-01353,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01354,0.0015,Low,0.16,Low Usage / Tenure Profile
+CUST-01355,0.0006,Low,0.08,Low Usage / Tenure Profile
+CUST-01356,0.0025,Low,0.26,Low Usage / Tenure Profile
+CUST-01357,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01358,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01359,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01360,0.0013,Low,0.14,Low Usage / Tenure Profile
+CUST-01361,0.0252,Low,3.08,Low Usage / Tenure Profile
+CUST-01362,0.0032,Low,0.37,Non-Active Account Status
+CUST-01363,0.0008,Low,0.09,Low Usage / Tenure Profile
+CUST-01364,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01365,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01366,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01367,0.9736,Critical,107.6,Non-Active Account Status
+CUST-01368,0.9718,Critical,105.48,Non-Active Account Status
+CUST-01369,0.9736,Critical,106.9,Non-Active Account Status
+CUST-01370,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01371,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01372,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01373,0.9981,Critical,115.28,Customer Complaint Flag
+CUST-01374,0.0003,Low,0.25,Low Usage / Tenure Profile
+CUST-01375,0.9738,Critical,127.02,Low Usage / Tenure Profile
+CUST-01376,0.0008,Low,0.08,Low Usage / Tenure Profile
+CUST-01377,0.9985,Critical,121.79,Customer Complaint Flag
+CUST-01378,0.9999,Critical,127.72,Customer Complaint Flag
+CUST-01379,0.9574,Critical,116.33,Non-Active Account Status
+CUST-01380,0.1604,Low,18.62,Low Usage / Tenure Profile
+CUST-01381,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-01382,0.9946,Critical,105.27,Non-Active Account Status
+CUST-01383,0.9977,Critical,118.64,Customer Complaint Flag
+CUST-01384,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01385,0.0003,Low,0.14,Low Usage / Tenure Profile
+CUST-01386,0.0018,Low,0.19,Low Usage / Tenure Profile
+CUST-01387,0.0003,Low,0.04,Non-Active Account Status
+CUST-01388,0.0006,Low,0.07,Low Usage / Tenure Profile
+CUST-01389,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-01390,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01391,0.0221,Low,2.86,Non-Active Account Status
+CUST-01392,0.0093,Low,1.18,Non-Active Account Status
+CUST-01393,0.0012,Low,0.12,Low Usage / Tenure Profile
+CUST-01394,0.0058,Low,0.61,Low Usage / Tenure Profile
+CUST-01395,0.8843,Critical,112.11,Low Usage / Tenure Profile
+CUST-01396,0.0011,Low,0.42,Low Usage / Tenure Profile
+CUST-01397,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-01398,0.0877,Low,11.3,Low Usage / Tenure Profile
+CUST-01399,0.0011,Low,0.14,Low Usage / Tenure Profile
+CUST-01400,0.9944,Critical,114.67,Low Usage / Tenure Profile
+CUST-01401,0.0015,Low,0.17,Low Usage / Tenure Profile
+CUST-01402,0.0132,Low,1.4,Non-Active Account Status
+CUST-01403,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-01404,0.0006,Low,0.07,Low Usage / Tenure Profile
+CUST-01405,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01406,0.0028,Low,0.32,Low Usage / Tenure Profile
+CUST-01407,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01408,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01409,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01410,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-01411,0.0362,Low,4.58,Low Usage / Tenure Profile
+CUST-01412,0.0022,Low,0.28,Non-Active Account Status
+CUST-01413,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01414,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01415,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01416,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01417,0.0115,Low,1.37,Non-Active Account Status
+CUST-01418,0.0029,Low,0.35,Non-Active Account Status
+CUST-01419,0.9777,Critical,125.6,Non-Active Account Status
+CUST-01420,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-01421,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01422,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01423,0.9998,Critical,116.8,Customer Complaint Flag
+CUST-01424,0.0005,Low,0.35,Low Usage / Tenure Profile
+CUST-01425,0.915,Critical,104.64,Low Usage / Tenure Profile
+CUST-01426,0.0011,Low,0.13,Low Usage / Tenure Profile
+CUST-01427,0.9998,Critical,107.2,Customer Complaint Flag
+CUST-01428,0.9992,Critical,106.83,Customer Complaint Flag
+CUST-01429,0.9918,Critical,124.31,Non-Active Account Status
+CUST-01430,0.0014,Low,0.17,Low Usage / Tenure Profile
+CUST-01431,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-01432,0.9996,Critical,120.91,Customer Complaint Flag
+CUST-01433,0.0082,Low,0.86,Low Usage / Tenure Profile
+CUST-01434,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-01435,0.0001,Low,0.05,Low Usage / Tenure Profile
+CUST-01436,0.0005,Low,0.07,Low Usage / Tenure Profile
+CUST-01437,0.0026,Low,0.28,Non-Active Account Status
+CUST-01438,0.0011,Low,0.13,Low Usage / Tenure Profile
+CUST-01439,0.0001,Low,0.04,Low Usage / Tenure Profile
+CUST-01440,0.0005,Low,0.07,Low Usage / Tenure Profile
+CUST-01441,0.0329,Low,3.66,Non-Active Account Status
+CUST-01442,0.0072,Low,0.76,Non-Active Account Status
+CUST-01443,0.0007,Low,0.08,Low Usage / Tenure Profile
+CUST-01444,0.0004,Low,0.04,Low Usage / Tenure Profile
+CUST-01445,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01446,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01447,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01448,0.0024,Low,0.52,Low Usage / Tenure Profile
+CUST-01449,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-01450,0.9999,Critical,110.15,Customer Complaint Flag
+CUST-01451,0.0006,Low,0.08,Low Usage / Tenure Profile
+CUST-01452,0.9082,Critical,109.97,Non-Active Account Status
+CUST-01453,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01454,0.0035,Low,0.46,Low Usage / Tenure Profile
+CUST-01455,0.0007,Low,0.08,Low Usage / Tenure Profile
+CUST-01456,0.0082,Low,0.87,Low Usage / Tenure Profile
+CUST-01457,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01458,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01459,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01460,0.0011,Low,0.13,Low Usage / Tenure Profile
+CUST-01461,0.0276,Low,3.46,Low Usage / Tenure Profile
+CUST-01462,0.0091,Low,1.08,Non-Active Account Status
+CUST-01463,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-01464,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01465,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01466,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01467,0.8286,Critical,96.35,Non-Active Account Status
+CUST-01468,0.8035,Critical,89.09,Non-Active Account Status
+CUST-01469,0.8286,Critical,102.56,Non-Active Account Status
+CUST-01470,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01471,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01472,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01473,0.9901,Critical,106.64,Non-Active Account Status
+CUST-01474,0.0003,Low,0.07,Low Usage / Tenure Profile
+CUST-01475,0.9996,Critical,118.45,Customer Complaint Flag
+CUST-01476,0.0006,Low,0.07,Low Usage / Tenure Profile
+CUST-01477,0.9997,Critical,116.31,Customer Complaint Flag
+CUST-01478,0.9909,Critical,129.78,Non-Active Account Status
+CUST-01479,0.984,Critical,115.78,Non-Active Account Status
+CUST-01480,0.0369,Low,4.34,Low Usage / Tenure Profile
+CUST-01481,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01482,0.959,Critical,102.24,Non-Active Account Status
+CUST-01483,0.0017,Low,0.21,Low Usage / Tenure Profile
+CUST-01484,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-01485,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-01486,0.0019,Low,0.2,Low Usage / Tenure Profile
+CUST-01487,0.0007,Low,0.09,Non-Active Account Status
+CUST-01488,0.0007,Low,0.09,Low Usage / Tenure Profile
+CUST-01489,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01490,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-01491,0.0216,Low,2.29,Non-Active Account Status
+CUST-01492,0.0151,Low,1.91,Non-Active Account Status
+CUST-01493,0.0045,Low,0.54,Low Usage / Tenure Profile
+CUST-01494,0.002,Low,0.25,Low Usage / Tenure Profile
+CUST-01495,0.0191,Low,2.22,Low Usage / Tenure Profile
+CUST-01496,0.0011,Low,0.48,Low Usage / Tenure Profile
+CUST-01497,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-01498,0.007,Low,1.56,Low Usage / Tenure Profile
+CUST-01499,0.0008,Low,0.09,Low Usage / Tenure Profile
+CUST-01500,0.996,Critical,121.79,Low Usage / Tenure Profile
+CUST-01501,0.0031,Low,0.38,Low Usage / Tenure Profile
+CUST-01502,0.6244,High,81.22,Non-Active Account Status
+CUST-01503,0.0004,Low,0.04,Low Usage / Tenure Profile
+CUST-01504,0.0009,Low,0.1,Low Usage / Tenure Profile
+CUST-01505,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01506,0.0008,Low,0.17,Low Usage / Tenure Profile
+CUST-01507,0.0013,Low,0.16,Low Usage / Tenure Profile
+CUST-01508,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01509,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01510,0.0006,Low,0.13,Low Usage / Tenure Profile
+CUST-01511,0.0088,Low,0.95,Low Usage / Tenure Profile
+CUST-01512,0.1024,Low,11.28,Non-Active Account Status
+CUST-01513,0.0001,Low,0.06,Low Usage / Tenure Profile
+CUST-01514,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01515,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01516,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01517,0.0545,Low,5.88,Non-Active Account Status
+CUST-01518,0.0253,Low,3.29,Non-Active Account Status
+CUST-01519,0.999,Critical,108.79,Customer Complaint Flag
+CUST-01520,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01521,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01522,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-01523,0.9982,Critical,127.82,Non-Active Account Status
+CUST-01524,0.0003,Low,0.06,Low Usage / Tenure Profile
+CUST-01525,0.0012,Low,0.28,Low Usage / Tenure Profile
+CUST-01526,0.0006,Low,0.07,Low Usage / Tenure Profile
+CUST-01527,0.9976,Critical,113.96,Non-Active Account Status
+CUST-01528,0.9995,Critical,117.37,Customer Complaint Flag
+CUST-01529,0.9824,Critical,106.81,Non-Active Account Status
+CUST-01530,0.0009,Low,0.11,Low Usage / Tenure Profile
+CUST-01531,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01532,0.9779,Critical,105.84,Non-Active Account Status
+CUST-01533,0.0023,Low,0.51,Low Usage / Tenure Profile
+CUST-01534,0.0002,Low,0.05,Low Usage / Tenure Profile
+CUST-01535,0.0001,Low,0.1,Low Usage / Tenure Profile
+CUST-01536,0.0013,Low,0.15,Low Usage / Tenure Profile
+CUST-01537,0.9957,Critical,124.86,Customer Complaint Flag
+CUST-01538,0.0017,Low,0.21,Low Usage / Tenure Profile
+CUST-01539,0.0001,Low,0.04,Low Usage / Tenure Profile
+CUST-01540,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01541,0.0005,Low,0.07,Non-Active Account Status
+CUST-01542,0.0011,Low,0.12,Non-Active Account Status
+CUST-01543,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-01544,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01545,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01546,0.0,Low,0.02,Low Usage / Tenure Profile
+CUST-01547,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01548,0.0017,Low,0.38,Low Usage / Tenure Profile
+CUST-01549,0.0002,Low,0.05,Low Usage / Tenure Profile
+CUST-01550,0.9999,Critical,206.37,Customer Complaint Flag
+CUST-01551,0.0006,Low,0.07,Low Usage / Tenure Profile
+CUST-01552,0.8374,Critical,97.47,Non-Active Account Status
+CUST-01553,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01554,0.0017,Low,0.2,Low Usage / Tenure Profile
+CUST-01555,0.0005,Low,0.06,Low Usage / Tenure Profile
+CUST-01556,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-01557,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01558,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01559,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01560,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01561,0.0064,Low,0.84,Low Usage / Tenure Profile
+CUST-01562,0.0062,Low,0.75,Non-Active Account Status
+CUST-01563,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-01564,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01565,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01566,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01567,0.8908,Critical,95.3,Non-Active Account Status
+CUST-01568,0.7303,Critical,76.9,Non-Active Account Status
+CUST-01569,0.8908,Critical,104.6,Non-Active Account Status
+CUST-01570,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-01571,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01572,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01573,0.9096,Critical,108.55,Non-Active Account Status
+CUST-01574,0.0003,Low,0.08,Low Usage / Tenure Profile
+CUST-01575,0.9666,Critical,104.11,Low Usage / Tenure Profile
+CUST-01576,0.0013,Low,0.15,Low Usage / Tenure Profile
+CUST-01577,0.9781,Critical,122.94,Non-Active Account Status
+CUST-01578,0.9977,Critical,126.85,Customer Complaint Flag
+CUST-01579,0.9082,Critical,118.96,Non-Active Account Status
+CUST-01580,0.184,Low,23.51,Low Usage / Tenure Profile
+CUST-01581,0.0006,Low,0.07,Low Usage / Tenure Profile
+CUST-01582,0.9997,Critical,113.07,Customer Complaint Flag
+CUST-01583,0.0583,Low,6.72,Low Usage / Tenure Profile
+CUST-01584,0.0011,Low,0.12,Low Usage / Tenure Profile
+CUST-01585,0.001,Low,0.41,Low Usage / Tenure Profile
+CUST-01586,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-01587,0.0034,Low,0.39,Non-Active Account Status
+CUST-01588,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-01589,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01590,0.0004,Low,0.04,Low Usage / Tenure Profile
+CUST-01591,0.0271,Low,2.98,Non-Active Account Status
+CUST-01592,0.0093,Low,0.99,Non-Active Account Status
+CUST-01593,0.0244,Low,3.16,Low Usage / Tenure Profile
+CUST-01594,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01595,0.0369,Low,4.68,Low Usage / Tenure Profile
+CUST-01596,0.0005,Low,0.21,Low Usage / Tenure Profile
+CUST-01597,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01598,0.0226,Low,2.47,Low Usage / Tenure Profile
+CUST-01599,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-01600,0.9944,Critical,111.21,Low Usage / Tenure Profile
+CUST-01601,0.0022,Low,0.29,Low Usage / Tenure Profile
+CUST-01602,0.1894,Low,20.56,Non-Active Account Status
+CUST-01603,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01604,0.0045,Low,0.57,Low Usage / Tenure Profile
+CUST-01605,0.0008,Low,0.09,Low Usage / Tenure Profile
+CUST-01606,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-01607,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01608,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01609,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01610,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-01611,0.0046,Low,0.52,Low Usage / Tenure Profile
+CUST-01612,0.0011,Low,0.14,Non-Active Account Status
+CUST-01613,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01614,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01615,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01616,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01617,0.0069,Low,0.72,Non-Active Account Status
+CUST-01618,0.049,Low,5.88,Non-Active Account Status
+CUST-01619,0.4917,High,64.37,Non-Active Account Status
+CUST-01620,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01621,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01622,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01623,0.9882,Critical,124.63,Non-Active Account Status
+CUST-01624,0.0,Low,0.02,Low Usage / Tenure Profile
+CUST-01625,0.9983,Critical,115.06,Customer Complaint Flag
+CUST-01626,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-01627,0.9999,Critical,114.59,Customer Complaint Flag
+CUST-01628,0.9991,Critical,109.76,Non-Active Account Status
+CUST-01629,0.9706,Critical,106.74,Non-Active Account Status
+CUST-01630,0.0332,Low,3.84,Low Usage / Tenure Profile
+CUST-01631,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01632,0.9989,Critical,127.36,Non-Active Account Status
+CUST-01633,0.0012,Low,0.15,Low Usage / Tenure Profile
+CUST-01634,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-01635,0.0001,Low,0.05,Low Usage / Tenure Profile
+CUST-01636,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01637,0.0017,Low,0.19,Non-Active Account Status
+CUST-01638,0.0004,Low,0.06,Low Usage / Tenure Profile
+CUST-01639,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01640,0.0004,Low,0.04,Low Usage / Tenure Profile
+CUST-01641,0.0012,Low,0.15,Non-Active Account Status
+CUST-01642,0.0028,Low,0.3,Non-Active Account Status
+CUST-01643,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01644,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01645,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-01646,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-01647,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01648,0.0008,Low,0.18,Low Usage / Tenure Profile
+CUST-01649,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01650,0.9997,Critical,125.9,Customer Complaint Flag
+CUST-01651,0.0018,Low,0.2,Low Usage / Tenure Profile
+CUST-01652,0.7303,Critical,81.85,Non-Active Account Status
+CUST-01653,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01654,0.0018,Low,0.2,Low Usage / Tenure Profile
+CUST-01655,0.0005,Low,0.06,Low Usage / Tenure Profile
+CUST-01656,0.0074,Low,0.86,Low Usage / Tenure Profile
+CUST-01657,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01658,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01659,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01660,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-01661,0.0198,Low,2.17,Low Usage / Tenure Profile
+CUST-01662,0.0134,Low,1.63,Non-Active Account Status
+CUST-01663,0.002,Low,0.25,Low Usage / Tenure Profile
+CUST-01664,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01665,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01666,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01667,0.0198,Low,2.52,Non-Active Account Status
+CUST-01668,0.0327,Low,3.62,Non-Active Account Status
+CUST-01669,0.9082,Critical,96.46,Non-Active Account Status
+CUST-01670,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-01671,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01672,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-01673,0.9938,Critical,124.03,Non-Active Account Status
+CUST-01674,0.0003,Low,0.06,Low Usage / Tenure Profile
+CUST-01675,0.9787,Critical,122.66,Low Usage / Tenure Profile
+CUST-01676,0.0006,Low,0.07,Low Usage / Tenure Profile
+CUST-01677,0.9998,Critical,123.94,Customer Complaint Flag
+CUST-01678,0.9931,Critical,115.66,Non-Active Account Status
+CUST-01679,0.8035,Critical,102.74,Non-Active Account Status
+CUST-01680,0.0022,Low,0.26,Low Usage / Tenure Profile
+CUST-01681,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01682,0.9955,Critical,125.85,Non-Active Account Status
+CUST-01683,0.0264,Low,3.29,Low Usage / Tenure Profile
+CUST-01684,0.0008,Low,0.09,Low Usage / Tenure Profile
+CUST-01685,0.0001,Low,0.04,Low Usage / Tenure Profile
+CUST-01686,0.001,Low,0.11,Low Usage / Tenure Profile
+CUST-01687,0.0046,Low,0.54,Non-Active Account Status
+CUST-01688,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-01689,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-01690,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-01691,0.0482,Low,6.05,Non-Active Account Status
+CUST-01692,0.0093,Low,1.2,Non-Active Account Status
+CUST-01693,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01694,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-01695,0.0089,Low,1.1,Low Usage / Tenure Profile
+CUST-01696,0.0008,Low,0.33,Low Usage / Tenure Profile
+CUST-01697,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-01698,0.0123,Low,1.55,Low Usage / Tenure Profile
+CUST-01699,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-01700,0.9999,Critical,123.77,Customer Complaint Flag
+CUST-01701,0.0037,Low,0.48,Low Usage / Tenure Profile
+CUST-01702,0.2966,Medium,38.76,Non-Active Account Status
+CUST-01703,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01704,0.0012,Low,0.14,Low Usage / Tenure Profile
+CUST-01705,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-01706,0.0039,Low,0.51,Low Usage / Tenure Profile
+CUST-01707,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01708,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01709,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01710,0.0005,Low,0.05,Low Usage / Tenure Profile
+CUST-01711,0.0239,Low,3.0,Low Usage / Tenure Profile
+CUST-01712,0.0272,Low,3.13,Customer Complaint Flag
+CUST-01713,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01714,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01715,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-01716,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01717,0.0103,Low,1.17,Non-Active Account Status
+CUST-01718,0.0123,Low,1.48,Non-Active Account Status
+CUST-01719,0.9325,Critical,113.91,Non-Active Account Status
+CUST-01720,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-01721,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01722,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-01723,0.9989,Critical,123.4,Non-Active Account Status
+CUST-01724,0.0003,Low,0.06,Low Usage / Tenure Profile
+CUST-01725,0.9914,Critical,116.88,Low Usage / Tenure Profile
+CUST-01726,0.0015,Low,0.16,Low Usage / Tenure Profile
+CUST-01727,0.9928,Critical,113.18,Non-Active Account Status
+CUST-01728,0.9999,Critical,127.55,Customer Complaint Flag
+CUST-01729,0.9935,Critical,105.03,Non-Active Account Status
+CUST-01730,0.0019,Low,0.22,Low Usage / Tenure Profile
+CUST-01731,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-01732,0.9984,Critical,106.03,Non-Active Account Status
+CUST-01733,0.0051,Low,0.63,Low Usage / Tenure Profile
+CUST-01734,0.0003,Low,0.06,Low Usage / Tenure Profile
+CUST-01735,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-01736,0.0008,Low,0.09,Low Usage / Tenure Profile
+CUST-01737,0.002,Low,0.26,Non-Active Account Status
+CUST-01738,0.0007,Low,0.08,Low Usage / Tenure Profile
+CUST-01739,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01740,0.0005,Low,0.06,Low Usage / Tenure Profile
+CUST-01741,0.0009,Low,0.1,Non-Active Account Status
+CUST-01742,0.0226,Low,2.51,Non-Active Account Status
+CUST-01743,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-01744,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-01745,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01746,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-01747,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01748,0.001,Low,0.22,Low Usage / Tenure Profile
+CUST-01749,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01750,0.9999,Critical,116.63,Customer Complaint Flag
+CUST-01751,0.0032,Low,0.39,Low Usage / Tenure Profile
+CUST-01752,0.8374,Critical,92.24,Non-Active Account Status
+CUST-01753,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01754,0.0032,Low,0.4,Low Usage / Tenure Profile
+CUST-01755,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-01756,0.0011,Low,0.14,Low Usage / Tenure Profile
+CUST-01757,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01758,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01759,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01760,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01761,0.0369,Low,4.19,Low Usage / Tenure Profile
+CUST-01762,0.0036,Low,0.4,Non-Active Account Status
+CUST-01763,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-01764,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01765,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01766,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01767,0.0342,Low,4.48,Non-Active Account Status
+CUST-01768,0.0563,Low,6.01,Non-Active Account Status
+CUST-01769,0.8908,Critical,96.53,Non-Active Account Status
+CUST-01770,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-01771,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01772,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01773,0.9999,Critical,121.42,Customer Complaint Flag
+CUST-01774,0.0003,Low,0.08,Low Usage / Tenure Profile
+CUST-01775,0.9962,Critical,121.16,Low Usage / Tenure Profile
+CUST-01776,0.0013,Low,0.15,Low Usage / Tenure Profile
+CUST-01777,0.9998,Critical,123.52,Customer Complaint Flag
+CUST-01778,0.9919,Critical,115.69,Non-Active Account Status
+CUST-01779,0.9972,Critical,113.62,Non-Active Account Status
+CUST-01780,0.001,Low,0.12,Low Usage / Tenure Profile
+CUST-01781,0.0004,Low,0.04,Low Usage / Tenure Profile
+CUST-01782,0.9956,Critical,125.2,Non-Active Account Status
+CUST-01783,0.0077,Low,0.86,Low Usage / Tenure Profile
+CUST-01784,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-01785,0.0001,Low,0.05,Low Usage / Tenure Profile
+CUST-01786,0.0005,Low,0.06,Low Usage / Tenure Profile
+CUST-01787,0.009,Low,1.02,Non-Active Account Status
+CUST-01788,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-01789,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-01790,0.0005,Low,0.05,Low Usage / Tenure Profile
+CUST-01791,0.0017,Low,0.21,Non-Active Account Status
+CUST-01792,0.0076,Low,0.86,Non-Active Account Status
+CUST-01793,0.0016,Low,0.18,Low Usage / Tenure Profile
+CUST-01794,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01795,0.0029,Low,0.37,Low Usage / Tenure Profile
+CUST-01796,0.0003,Low,0.11,Low Usage / Tenure Profile
+CUST-01797,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01798,0.0073,Low,1.51,Low Usage / Tenure Profile
+CUST-01799,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-01800,0.9952,Critical,120.62,Low Usage / Tenure Profile
+CUST-01801,0.0039,Low,0.47,Low Usage / Tenure Profile
+CUST-01802,0.8286,Critical,100.43,Non-Active Account Status
+CUST-01803,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01804,0.0026,Low,0.32,Low Usage / Tenure Profile
+CUST-01805,0.001,Low,0.12,Low Usage / Tenure Profile
+CUST-01806,0.0071,Low,0.88,Low Usage / Tenure Profile
+CUST-01807,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01808,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01809,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01810,0.0011,Low,0.12,Low Usage / Tenure Profile
+CUST-01811,0.0083,Low,0.92,Low Usage / Tenure Profile
+CUST-01812,0.4295,Medium,50.02,Non-Active Account Status
+CUST-01813,0.0005,Low,0.06,Low Usage / Tenure Profile
+CUST-01814,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01815,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01816,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01817,0.0117,Low,1.46,Non-Active Account Status
+CUST-01818,0.0249,Low,2.92,Non-Active Account Status
+CUST-01819,0.9718,Critical,114.63,Non-Active Account Status
+CUST-01820,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01821,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01822,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-01823,0.9974,Critical,118.43,Non-Active Account Status
+CUST-01824,0.0003,Low,0.06,Low Usage / Tenure Profile
+CUST-01825,0.9786,Critical,121.54,Low Usage / Tenure Profile
+CUST-01826,0.0006,Low,0.06,Low Usage / Tenure Profile
+CUST-01827,0.9941,Critical,117.68,Non-Active Account Status
+CUST-01828,0.9983,Critical,117.29,Non-Active Account Status
+CUST-01829,0.9736,Critical,125.65,Non-Active Account Status
+CUST-01830,0.0057,Low,0.68,Low Usage / Tenure Profile
+CUST-01831,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01832,0.9968,Critical,129.67,Non-Active Account Status
+CUST-01833,0.0254,Low,2.97,Low Usage / Tenure Profile
+CUST-01834,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01835,0.0001,Low,0.04,Low Usage / Tenure Profile
+CUST-01836,0.0012,Low,0.13,Low Usage / Tenure Profile
+CUST-01837,0.0007,Low,0.08,Non-Active Account Status
+CUST-01838,0.0006,Low,0.06,Low Usage / Tenure Profile
+CUST-01839,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01840,0.0007,Low,0.09,Low Usage / Tenure Profile
+CUST-01841,0.0037,Low,0.39,Non-Active Account Status
+CUST-01842,0.0153,Low,1.83,Non-Active Account Status
+CUST-01843,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01844,0.0015,Low,0.19,Low Usage / Tenure Profile
+CUST-01845,0.0301,Low,3.28,Low Usage / Tenure Profile
+CUST-01846,0.0003,Low,0.14,Low Usage / Tenure Profile
+CUST-01847,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-01848,0.0231,Low,2.81,Low Usage / Tenure Profile
+CUST-01849,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-01850,0.9968,Critical,124.4,Low Usage / Tenure Profile
+CUST-01851,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01852,0.3026,Medium,38.93,Non-Active Account Status
+CUST-01853,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01854,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-01855,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-01856,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01857,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01858,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-01859,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01860,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01861,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-01862,0.0013,Low,0.17,Non-Active Account Status
+CUST-01863,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-01864,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01865,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01866,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01867,0.0064,Low,0.83,Non-Active Account Status
+CUST-01868,0.0113,Low,1.24,Non-Active Account Status
+CUST-01869,0.9789,Critical,116.24,Non-Active Account Status
+CUST-01870,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01871,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01872,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01873,0.9988,Critical,130.59,Non-Active Account Status
+CUST-01874,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01875,0.972,Critical,125.03,Low Usage / Tenure Profile
+CUST-01876,0.0018,Low,0.22,Low Usage / Tenure Profile
+CUST-01877,0.9997,Critical,111.93,Customer Complaint Flag
+CUST-01878,0.9748,Critical,110.42,Non-Active Account Status
+CUST-01879,0.9962,Critical,118.77,Non-Active Account Status
+CUST-01880,0.006,Low,0.72,Low Usage / Tenure Profile
+CUST-01881,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01882,0.9948,Critical,120.93,Non-Active Account Status
+CUST-01883,0.0158,Low,1.83,Low Usage / Tenure Profile
+CUST-01884,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-01885,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-01886,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01887,0.0007,Low,0.08,Non-Active Account Status
+CUST-01888,0.0005,Low,0.05,Low Usage / Tenure Profile
+CUST-01889,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01890,0.0008,Low,0.09,Low Usage / Tenure Profile
+CUST-01891,0.0328,Low,3.63,Non-Active Account Status
+CUST-01892,0.0516,Low,6.44,Non-Active Account Status
+CUST-01893,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-01894,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-01895,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-01896,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01897,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01898,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-01899,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01900,0.9858,Critical,104.81,Low Usage / Tenure Profile
+CUST-01901,0.009,Low,1.08,Low Usage / Tenure Profile
+CUST-01902,0.0147,Low,1.55,Non-Active Account Status
+CUST-01903,0.0005,Low,0.07,Low Usage / Tenure Profile
+CUST-01904,0.0038,Low,0.41,Low Usage / Tenure Profile
+CUST-01905,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-01906,0.003,Low,0.35,Low Usage / Tenure Profile
+CUST-01907,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-01908,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-01909,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-01910,0.0132,Low,1.69,Low Usage / Tenure Profile
+CUST-01911,0.0121,Low,1.28,Low Usage / Tenure Profile
+CUST-01912,0.0553,Low,6.06,Non-Active Account Status
+CUST-01913,0.0015,Low,0.35,Customer Complaint Flag
+CUST-01914,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01915,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-01916,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-01917,0.0207,Low,2.52,Non-Active Account Status
+CUST-01918,0.0445,Low,5.52,Non-Active Account Status
+CUST-01919,0.9415,Critical,113.54,Non-Active Account Status
+CUST-01920,0.0005,Low,0.07,Low Usage / Tenure Profile
+CUST-01921,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01922,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-01923,0.9819,Critical,115.29,Non-Active Account Status
+CUST-01924,0.0005,Low,0.11,Low Usage / Tenure Profile
+CUST-01925,0.097,Low,10.75,Low Usage / Tenure Profile
+CUST-01926,0.0022,Low,0.24,Low Usage / Tenure Profile
+CUST-01927,0.9973,Critical,113.81,Non-Active Account Status
+CUST-01928,0.9996,Critical,123.5,Customer Complaint Flag
+CUST-01929,0.4305,Medium,45.36,Non-Active Account Status
+CUST-01930,0.0068,Low,0.79,Low Usage / Tenure Profile
+CUST-01931,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01932,0.9922,Critical,119.95,Non-Active Account Status
+CUST-01933,0.0015,Low,0.19,Low Usage / Tenure Profile
+CUST-01934,0.0003,Low,0.08,Low Usage / Tenure Profile
+CUST-01935,0.0001,Low,0.06,Low Usage / Tenure Profile
+CUST-01936,0.008,Low,0.86,Low Usage / Tenure Profile
+CUST-01937,0.0022,Low,0.26,Non-Active Account Status
+CUST-01938,0.0016,Low,0.2,Low Usage / Tenure Profile
+CUST-01939,0.0001,Low,0.04,Low Usage / Tenure Profile
+CUST-01940,0.0012,Low,0.13,Low Usage / Tenure Profile
+CUST-01941,0.0016,Low,0.18,Non-Active Account Status
+CUST-01942,0.002,Low,0.23,Non-Active Account Status
+CUST-01943,0.0022,Low,0.26,Low Usage / Tenure Profile
+CUST-01944,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01945,0.0007,Low,0.09,Low Usage / Tenure Profile
+CUST-01946,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-01947,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01948,0.0004,Low,0.09,Low Usage / Tenure Profile
+CUST-01949,0.0005,Low,0.05,Low Usage / Tenure Profile
+CUST-01950,0.998,Critical,128.86,Low Usage / Tenure Profile
+CUST-01951,0.0057,Low,0.74,Low Usage / Tenure Profile
+CUST-01952,0.7303,Critical,76.81,Non-Active Account Status
+CUST-01953,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01954,0.0036,Low,0.47,Low Usage / Tenure Profile
+CUST-01955,0.0006,Low,0.08,Low Usage / Tenure Profile
+CUST-01956,0.0005,Low,0.06,Low Usage / Tenure Profile
+CUST-01957,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01958,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01959,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01960,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-01961,0.0077,Low,0.94,Low Usage / Tenure Profile
+CUST-01962,0.0076,Low,0.87,Non-Active Account Status
+CUST-01963,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-01964,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01965,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-01966,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-01967,0.9082,Critical,112.64,Non-Active Account Status
+CUST-01968,0.8908,Critical,113.26,Non-Active Account Status
+CUST-01969,0.9082,Critical,106.48,Non-Active Account Status
+CUST-01970,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-01971,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-01972,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-01973,0.9997,Critical,124.04,Customer Complaint Flag
+CUST-01974,0.0003,Low,0.06,Low Usage / Tenure Profile
+CUST-01975,0.994,Critical,108.78,Customer Complaint Flag
+CUST-01976,0.001,Low,0.11,Low Usage / Tenure Profile
+CUST-01977,0.9878,Critical,115.63,Non-Active Account Status
+CUST-01978,0.596,High,77.24,Non-Active Account Status
+CUST-01979,0.9983,Critical,123.93,Customer Complaint Flag
+CUST-01980,0.0089,Low,0.99,Low Usage / Tenure Profile
+CUST-01981,0.0009,Low,0.12,Low Usage / Tenure Profile
+CUST-01982,0.9955,Critical,114.26,Non-Active Account Status
+CUST-01983,0.0264,Low,3.36,Low Usage / Tenure Profile
+CUST-01984,0.0004,Low,0.04,Low Usage / Tenure Profile
+CUST-01985,0.0008,Low,0.34,Low Usage / Tenure Profile
+CUST-01986,0.0006,Low,0.08,Low Usage / Tenure Profile
+CUST-01987,0.4199,Medium,46.88,Non-Active Account Status
+CUST-01988,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-01989,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-01990,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01991,0.0221,Low,2.37,Non-Active Account Status
+CUST-01992,0.0093,Low,1.14,Non-Active Account Status
+CUST-01993,0.0006,Low,0.07,Low Usage / Tenure Profile
+CUST-01994,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-01995,0.0033,Low,0.39,Low Usage / Tenure Profile
+CUST-01996,0.0008,Low,0.34,Low Usage / Tenure Profile
+CUST-01997,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-01998,0.0273,Low,3.1,Low Usage / Tenure Profile
+CUST-01999,0.0007,Low,0.08,Low Usage / Tenure Profile
+CUST-02000,0.9936,Critical,117.75,Low Usage / Tenure Profile
+CUST-02001,0.0037,Low,0.48,Low Usage / Tenure Profile
+CUST-02002,0.8374,Critical,97.62,Non-Active Account Status
+CUST-02003,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02004,0.0016,Low,0.2,Low Usage / Tenure Profile
+CUST-02005,0.0004,Low,0.04,Low Usage / Tenure Profile
+CUST-02006,0.0026,Low,0.33,Low Usage / Tenure Profile
+CUST-02007,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02008,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02009,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02010,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02011,0.0057,Low,0.61,Low Usage / Tenure Profile
+CUST-02012,0.0067,Low,0.75,Non-Active Account Status
+CUST-02013,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02014,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02015,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02016,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02017,0.0082,Low,0.92,Non-Active Account Status
+CUST-02018,0.0292,Low,3.08,Non-Active Account Status
+CUST-02019,0.999,Critical,120.84,Customer Complaint Flag
+CUST-02020,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-02021,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02022,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-02023,0.9991,Critical,105.14,Non-Active Account Status
+CUST-02024,0.0003,Low,0.07,Low Usage / Tenure Profile
+CUST-02025,0.9981,Critical,116.65,Low Usage / Tenure Profile
+CUST-02026,0.0017,Low,0.19,Low Usage / Tenure Profile
+CUST-02027,0.9956,Critical,125.57,Non-Active Account Status
+CUST-02028,1.0,Critical,114.78,Customer Complaint Flag
+CUST-02029,0.9972,Critical,118.47,Non-Active Account Status
+CUST-02030,0.0012,Low,0.15,Low Usage / Tenure Profile
+CUST-02031,0.0004,Low,0.04,Low Usage / Tenure Profile
+CUST-02032,0.9999,Critical,118.37,Customer Complaint Flag
+CUST-02033,0.0077,Low,0.87,Low Usage / Tenure Profile
+CUST-02034,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-02035,0.0001,Low,0.04,Low Usage / Tenure Profile
+CUST-02036,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-02037,0.0015,Low,0.19,Non-Active Account Status
+CUST-02038,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-02039,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02040,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-02041,0.0014,Low,0.16,Non-Active Account Status
+CUST-02042,0.0185,Low,2.32,Non-Active Account Status
+CUST-02043,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-02044,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02045,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-02046,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02047,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02048,0.0012,Low,0.27,Low Usage / Tenure Profile
+CUST-02049,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-02050,0.9971,Critical,113.37,Low Usage / Tenure Profile
+CUST-02051,0.0037,Low,0.49,Low Usage / Tenure Profile
+CUST-02052,0.8374,Critical,88.17,Non-Active Account Status
+CUST-02053,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02054,0.0016,Low,0.2,Low Usage / Tenure Profile
+CUST-02055,0.0004,Low,0.04,Low Usage / Tenure Profile
+CUST-02056,0.0026,Low,0.3,Low Usage / Tenure Profile
+CUST-02057,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02058,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02059,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02060,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02061,0.0057,Low,0.75,Low Usage / Tenure Profile
+CUST-02062,0.0067,Low,0.75,Non-Active Account Status
+CUST-02063,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02064,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02065,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02066,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02067,0.0082,Low,0.97,Non-Active Account Status
+CUST-02068,0.0292,Low,3.8,Non-Active Account Status
+CUST-02069,0.8908,Critical,99.47,Non-Active Account Status
+CUST-02070,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-02071,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02072,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-02073,0.9999,Critical,112.19,Customer Complaint Flag
+CUST-02074,0.0003,Low,0.08,Low Usage / Tenure Profile
+CUST-02075,0.9981,Critical,114.86,Low Usage / Tenure Profile
+CUST-02076,0.0017,Low,0.2,Low Usage / Tenure Profile
+CUST-02077,0.9999,Critical,130.49,Customer Complaint Flag
+CUST-02078,0.9989,Critical,109.62,Non-Active Account Status
+CUST-02079,0.9999,Critical,112.78,Customer Complaint Flag
+CUST-02080,0.0012,Low,0.13,Low Usage / Tenure Profile
+CUST-02081,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-02082,0.9986,Critical,109.95,Non-Active Account Status
+CUST-02083,0.0077,Low,0.94,Low Usage / Tenure Profile
+CUST-02084,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-02085,0.0001,Low,0.04,Low Usage / Tenure Profile
+CUST-02086,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-02087,0.0015,Low,0.17,Non-Active Account Status
+CUST-02088,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-02089,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02090,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-02091,0.0014,Low,0.16,Non-Active Account Status
+CUST-02092,0.0185,Low,2.35,Non-Active Account Status
+CUST-02093,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-02094,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02095,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-02096,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02097,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02098,0.0012,Low,0.27,Low Usage / Tenure Profile
+CUST-02099,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-02100,0.9971,Critical,110.8,Low Usage / Tenure Profile
+CUST-02101,0.0009,Low,0.11,Low Usage / Tenure Profile
+CUST-02102,0.0437,Low,4.74,Non-Active Account Status
+CUST-02103,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-02104,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-02105,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-02106,0.0005,Low,0.11,Low Usage / Tenure Profile
+CUST-02107,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-02108,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02109,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02110,0.0005,Low,0.09,Low Usage / Tenure Profile
+CUST-02111,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-02112,0.0014,Low,0.17,Customer Complaint Flag
+CUST-02113,0.0002,Low,0.13,Low Usage / Tenure Profile
+CUST-02114,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02115,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02116,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02117,0.0161,Low,1.8,Non-Active Account Status
+CUST-02118,0.0195,Low,2.07,Non-Active Account Status
+CUST-02119,0.975,Critical,105.0,Non-Active Account Status
+CUST-02120,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02121,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02122,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-02123,0.9959,Critical,111.74,Non-Active Account Status
+CUST-02124,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-02125,0.0089,Low,1.88,Low Usage / Tenure Profile
+CUST-02126,0.0033,Low,0.38,Low Usage / Tenure Profile
+CUST-02127,0.9999,Critical,113.75,Customer Complaint Flag
+CUST-02128,0.9996,Critical,113.42,Customer Complaint Flag
+CUST-02129,0.9855,Critical,105.66,Non-Active Account Status
+CUST-02130,0.003,Low,0.32,Low Usage / Tenure Profile
+CUST-02131,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02132,0.9958,Critical,124.22,Non-Active Account Status
+CUST-02133,0.0124,Low,2.99,Low Usage / Tenure Profile
+CUST-02134,0.0004,Low,0.31,Low Usage / Tenure Profile
+CUST-02135,0.0002,Low,0.13,Low Usage / Tenure Profile
+CUST-02136,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-02137,0.0023,Low,0.26,Non-Active Account Status
+CUST-02138,0.0008,Low,0.1,Low Usage / Tenure Profile
+CUST-02139,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02140,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-02141,0.0116,Low,1.49,Non-Active Account Status
+CUST-02142,0.005,Low,0.59,Non-Active Account Status
+CUST-02143,0.0028,Low,0.34,Low Usage / Tenure Profile
+CUST-02144,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-02145,0.0009,Low,0.1,Low Usage / Tenure Profile
+CUST-02146,0.0001,Low,0.04,Low Usage / Tenure Profile
+CUST-02147,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02148,0.0005,Low,0.43,Low Usage / Tenure Profile
+CUST-02149,0.0003,Low,0.06,Low Usage / Tenure Profile
+CUST-02150,1.0,Critical,197.69,Customer Complaint Flag
+CUST-02151,0.0007,Low,0.15,Low Usage / Tenure Profile
+CUST-02152,0.0722,Low,14.08,Low Usage / Tenure Profile
+CUST-02153,0.0004,Low,0.09,Low Usage / Tenure Profile
+CUST-02154,0.0003,Low,0.06,Low Usage / Tenure Profile
+CUST-02155,0.0004,Low,0.08,Low Usage / Tenure Profile
+CUST-02156,0.0004,Low,0.09,Low Usage / Tenure Profile
+CUST-02157,0.0003,Low,0.06,Low Usage / Tenure Profile
+CUST-02158,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02159,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02160,0.0014,Low,0.27,Low Usage / Tenure Profile
+CUST-02161,0.0003,Low,0.07,Low Usage / Tenure Profile
+CUST-02162,0.0024,Low,0.49,Low Usage / Tenure Profile
+CUST-02163,0.0001,Low,0.08,Low Usage / Tenure Profile
+CUST-02164,0.0017,Low,0.36,Low Usage / Tenure Profile
+CUST-02165,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02166,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-02167,0.0008,Low,0.19,Low Usage / Tenure Profile
+CUST-02168,0.0032,Low,0.68,Low Usage / Tenure Profile
+CUST-02169,0.9923,Critical,207.43,Low Usage / Tenure Profile
+CUST-02170,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02171,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02172,0.0003,Low,0.07,Low Usage / Tenure Profile
+CUST-02173,0.9996,Critical,217.42,Customer Complaint Flag
+CUST-02174,0.0006,Low,0.41,Customer Complaint Flag
+CUST-02175,0.0003,Low,0.06,Low Usage / Tenure Profile
+CUST-02176,0.0221,Low,4.88,Low Usage / Tenure Profile
+CUST-02177,0.9942,Critical,211.95,Customer Complaint Flag
+CUST-02178,0.0571,Low,13.29,Low Usage / Tenure Profile
+CUST-02179,0.9806,Critical,201.63,Low Usage / Tenure Profile
+CUST-02180,0.0031,Low,0.75,Low Usage / Tenure Profile
+CUST-02181,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02182,0.9991,Critical,239.72,Customer Complaint Flag
+CUST-02183,0.0122,Low,2.85,Low Usage / Tenure Profile
+CUST-02184,0.0004,Low,0.25,Low Usage / Tenure Profile
+CUST-02185,0.0002,Low,0.18,Low Usage / Tenure Profile
+CUST-02186,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-02187,0.0004,Low,0.08,Low Usage / Tenure Profile
+CUST-02188,0.0004,Low,0.1,Low Usage / Tenure Profile
+CUST-02189,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02190,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02191,0.008,Low,1.59,Low Usage / Tenure Profile
+CUST-02192,0.002,Low,0.44,Low Usage / Tenure Profile
+CUST-02193,0.0009,Low,0.2,Low Usage / Tenure Profile
+CUST-02194,0.0004,Low,0.08,Low Usage / Tenure Profile
+CUST-02195,0.0106,Low,2.35,Low Usage / Tenure Profile
+CUST-02196,0.0001,Low,0.04,Low Usage / Tenure Profile
+CUST-02197,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02198,0.0081,Low,6.06,Low Usage / Tenure Profile
+CUST-02199,0.0003,Low,0.05,Low Usage / Tenure Profile
+CUST-02200,0.9996,Critical,225.15,Customer Complaint Flag
+CUST-02201,0.0015,Low,0.16,Low Usage / Tenure Profile
+CUST-02202,0.2318,Low,30.01,Non-Active Account Status
+CUST-02203,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02204,0.0006,Low,0.07,Low Usage / Tenure Profile
+CUST-02205,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-02206,0.0013,Low,0.16,Low Usage / Tenure Profile
+CUST-02207,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02208,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02209,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02210,0.0007,Low,0.07,Low Usage / Tenure Profile
+CUST-02211,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-02212,0.0056,Low,0.65,Non-Active Account Status
+CUST-02213,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02214,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02215,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02216,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02217,0.0195,Low,2.1,Non-Active Account Status
+CUST-02218,0.0434,Low,5.61,Non-Active Account Status
+CUST-02219,0.9748,Critical,126.46,Non-Active Account Status
+CUST-02220,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02221,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02222,0.0009,Low,0.1,Low Usage / Tenure Profile
+CUST-02223,0.9999,Critical,115.78,Customer Complaint Flag
+CUST-02224,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02225,0.0547,Low,7.02,Low Usage / Tenure Profile
+CUST-02226,0.0014,Low,0.15,Low Usage / Tenure Profile
+CUST-02227,0.9987,Critical,123.2,Non-Active Account Status
+CUST-02228,0.9999,Critical,106.61,Customer Complaint Flag
+CUST-02229,0.9155,Critical,96.95,Non-Active Account Status
+CUST-02230,0.0046,Low,0.56,Low Usage / Tenure Profile
+CUST-02231,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02232,0.9969,Critical,121.66,Non-Active Account Status
+CUST-02233,0.137,Low,14.7,Low Usage / Tenure Profile
+CUST-02234,0.0004,Low,0.09,Low Usage / Tenure Profile
+CUST-02235,0.0002,Low,0.1,Low Usage / Tenure Profile
+CUST-02236,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-02237,0.0035,Low,0.38,Non-Active Account Status
+CUST-02238,0.0008,Low,0.09,Low Usage / Tenure Profile
+CUST-02239,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02240,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-02241,0.0013,Low,0.14,Non-Active Account Status
+CUST-02242,0.0082,Low,0.87,Non-Active Account Status
+CUST-02243,0.0029,Low,0.33,Low Usage / Tenure Profile
+CUST-02244,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-02245,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-02246,0.0001,Low,0.05,Low Usage / Tenure Profile
+CUST-02247,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02248,0.0014,Low,0.31,Low Usage / Tenure Profile
+CUST-02249,0.0007,Low,0.08,Low Usage / Tenure Profile
+CUST-02250,1.0,Critical,113.94,Customer Complaint Flag
+CUST-02251,0.0005,Low,0.12,Low Usage / Tenure Profile
+CUST-02252,0.0317,Low,3.96,Non-Active Account Status
+CUST-02253,0.0003,Low,0.06,Low Usage / Tenure Profile
+CUST-02254,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-02255,0.0003,Low,0.08,Low Usage / Tenure Profile
+CUST-02256,0.0003,Low,0.07,Low Usage / Tenure Profile
+CUST-02257,0.0003,Low,0.06,Low Usage / Tenure Profile
+CUST-02258,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02259,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02260,0.0016,Low,0.34,Low Usage / Tenure Profile
+CUST-02261,0.0003,Low,0.06,Low Usage / Tenure Profile
+CUST-02262,0.0036,Low,0.48,Customer Complaint Flag
+CUST-02263,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02264,0.0009,Low,0.17,Low Usage / Tenure Profile
+CUST-02265,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02266,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02267,0.0057,Low,0.72,Non-Active Account Status
+CUST-02268,0.0075,Low,0.89,Non-Active Account Status
+CUST-02269,0.9958,Critical,123.33,Non-Active Account Status
+CUST-02270,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02271,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02272,0.0003,Low,0.07,Low Usage / Tenure Profile
+CUST-02273,0.9998,Critical,124.66,Customer Complaint Flag
+CUST-02274,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02275,0.0002,Low,0.06,Low Usage / Tenure Profile
+CUST-02276,0.0007,Low,0.13,Low Usage / Tenure Profile
+CUST-02277,0.9981,Critical,119.24,Customer Complaint Flag
+CUST-02278,0.9987,Critical,110.43,Customer Complaint Flag
+CUST-02279,0.5831,High,74.31,Non-Active Account Status
+CUST-02280,0.0013,Low,0.28,Low Usage / Tenure Profile
+CUST-02281,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02282,0.9993,Critical,109.73,Customer Complaint Flag
+CUST-02283,0.0017,Low,0.36,Low Usage / Tenure Profile
+CUST-02284,0.0003,Low,0.07,Low Usage / Tenure Profile
+CUST-02285,0.0003,Low,0.22,Low Usage / Tenure Profile
+CUST-02286,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-02287,0.1183,Low,15.16,Customer Complaint Flag
+CUST-02288,0.0006,Low,0.13,Low Usage / Tenure Profile
+CUST-02289,0.0001,Low,0.04,Low Usage / Tenure Profile
+CUST-02290,0.0002,Low,0.05,Low Usage / Tenure Profile
+CUST-02291,0.0281,Low,3.66,Non-Active Account Status
+CUST-02292,0.034,Low,4.19,Non-Active Account Status
+CUST-02293,0.0006,Low,0.13,Low Usage / Tenure Profile
+CUST-02294,0.0004,Low,0.08,Low Usage / Tenure Profile
+CUST-02295,0.0003,Low,0.07,Low Usage / Tenure Profile
+CUST-02296,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02297,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02298,0.001,Low,0.69,Low Usage / Tenure Profile
+CUST-02299,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02300,0.9996,Critical,228.34,Customer Complaint Flag
+CUST-02301,0.0047,Low,0.61,Low Usage / Tenure Profile
+CUST-02302,0.4185,Medium,52.2,Non-Active Account Status
+CUST-02303,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02304,0.008,Low,0.94,Low Usage / Tenure Profile
+CUST-02305,0.0008,Low,0.09,Low Usage / Tenure Profile
+CUST-02306,0.0008,Low,0.09,Low Usage / Tenure Profile
+CUST-02307,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-02308,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02309,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02310,0.0017,Low,0.22,Low Usage / Tenure Profile
+CUST-02311,0.001,Low,0.12,Low Usage / Tenure Profile
+CUST-02312,0.0041,Low,0.44,Non-Active Account Status
+CUST-02313,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02314,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02315,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-02316,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02317,0.0293,Low,3.21,Non-Active Account Status
+CUST-02318,0.0546,Low,6.83,Non-Active Account Status
+CUST-02319,0.9047,Critical,106.66,Non-Active Account Status
+CUST-02320,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02321,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02322,0.0007,Low,0.07,Low Usage / Tenure Profile
+CUST-02323,0.9998,Critical,115.42,Customer Complaint Flag
+CUST-02324,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02325,0.7743,Critical,86.55,Low Usage / Tenure Profile
+CUST-02326,0.0012,Low,0.15,Low Usage / Tenure Profile
+CUST-02327,0.9998,Critical,110.32,Customer Complaint Flag
+CUST-02328,0.9996,Critical,110.05,Customer Complaint Flag
+CUST-02329,0.9782,Critical,117.32,Non-Active Account Status
+CUST-02330,0.002,Low,0.23,Low Usage / Tenure Profile
+CUST-02331,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02332,0.999,Critical,114.67,Non-Active Account Status
+CUST-02333,0.5198,High,65.77,Low Usage / Tenure Profile
+CUST-02334,0.0004,Low,0.08,Low Usage / Tenure Profile
+CUST-02335,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02336,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-02337,0.0045,Low,0.57,Non-Active Account Status
+CUST-02338,0.0011,Low,0.13,Low Usage / Tenure Profile
+CUST-02339,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02340,0.0005,Low,0.05,Low Usage / Tenure Profile
+CUST-02341,0.0023,Low,0.26,Non-Active Account Status
+CUST-02342,0.0055,Low,0.58,Non-Active Account Status
+CUST-02343,0.0089,Low,1.1,Low Usage / Tenure Profile
+CUST-02344,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02345,0.0037,Low,0.46,Low Usage / Tenure Profile
+CUST-02346,0.0002,Low,0.07,Low Usage / Tenure Profile
+CUST-02347,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02348,0.0068,Low,1.58,Low Usage / Tenure Profile
+CUST-02349,0.0009,Low,0.09,Low Usage / Tenure Profile
+CUST-02350,1.0,Critical,105.48,Customer Complaint Flag
+CUST-02351,0.002,Low,0.4,Low Usage / Tenure Profile
+CUST-02352,0.017,Low,2.16,Non-Active Account Status
+CUST-02353,0.0004,Low,0.09,Low Usage / Tenure Profile
+CUST-02354,0.0005,Low,0.11,Low Usage / Tenure Profile
+CUST-02355,0.0004,Low,0.08,Low Usage / Tenure Profile
+CUST-02356,0.0003,Low,0.06,Low Usage / Tenure Profile
+CUST-02357,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02358,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02359,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02360,0.0028,Low,0.55,Low Usage / Tenure Profile
+CUST-02361,0.0002,Low,0.05,Low Usage / Tenure Profile
+CUST-02362,0.0064,Low,0.68,Non-Active Account Status
+CUST-02363,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02364,0.0006,Low,0.14,Low Usage / Tenure Profile
+CUST-02365,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02366,0.0002,Low,0.05,Low Usage / Tenure Profile
+CUST-02367,0.0436,Low,4.87,Non-Active Account Status
+CUST-02368,0.0024,Low,0.28,Non-Active Account Status
+CUST-02369,0.9885,Critical,113.16,Non-Active Account Status
+CUST-02370,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02371,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02372,0.0006,Low,0.12,Low Usage / Tenure Profile
+CUST-02373,0.9997,Critical,112.82,Customer Complaint Flag
+CUST-02374,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02375,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02376,0.026,Low,5.22,Low Usage / Tenure Profile
+CUST-02377,0.9975,Critical,127.42,Customer Complaint Flag
+CUST-02378,0.9985,Critical,120.48,Customer Complaint Flag
+CUST-02379,0.9734,Critical,105.48,Non-Active Account Status
+CUST-02380,0.003,Low,0.67,Low Usage / Tenure Profile
+CUST-02381,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02382,0.9995,Critical,111.06,Customer Complaint Flag
+CUST-02383,0.0021,Low,0.42,Low Usage / Tenure Profile
+CUST-02384,0.0002,Low,0.12,Low Usage / Tenure Profile
+CUST-02385,0.0022,Low,1.48,Customer Complaint Flag
+CUST-02386,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02387,0.0545,Low,7.13,Non-Active Account Status
+CUST-02388,0.0005,Low,0.1,Low Usage / Tenure Profile
+CUST-02389,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02390,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02391,0.0599,Low,7.22,Non-Active Account Status
+CUST-02392,0.0563,Low,7.02,Non-Active Account Status
+CUST-02393,0.0016,Low,0.35,Low Usage / Tenure Profile
+CUST-02394,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02395,0.0007,Low,0.15,Low Usage / Tenure Profile
+CUST-02396,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02397,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02398,0.0008,Low,0.54,Low Usage / Tenure Profile
+CUST-02399,0.0005,Low,0.11,Low Usage / Tenure Profile
+CUST-02400,0.9822,Critical,216.1,Low Usage / Tenure Profile
+CUST-02401,0.0006,Low,0.08,Low Usage / Tenure Profile
+CUST-02402,0.9047,Critical,113.66,Non-Active Account Status
+CUST-02403,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02404,0.0057,Low,0.73,Low Usage / Tenure Profile
+CUST-02405,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-02406,0.0006,Low,0.07,Low Usage / Tenure Profile
+CUST-02407,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02408,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02409,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02410,0.0011,Low,0.15,Low Usage / Tenure Profile
+CUST-02411,0.0009,Low,0.11,Low Usage / Tenure Profile
+CUST-02412,0.0136,Low,1.77,Non-Active Account Status
+CUST-02413,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-02414,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02415,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02416,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02417,0.0104,Low,1.16,Non-Active Account Status
+CUST-02418,0.081,Low,9.61,Non-Active Account Status
+CUST-02419,0.9704,Critical,103.46,Non-Active Account Status
+CUST-02420,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-02421,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02422,0.0006,Low,0.06,Low Usage / Tenure Profile
+CUST-02423,0.9959,Critical,124.41,Non-Active Account Status
+CUST-02424,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02425,0.9343,Critical,120.03,Low Usage / Tenure Profile
+CUST-02426,0.0072,Low,0.89,Low Usage / Tenure Profile
+CUST-02427,0.997,Critical,106.36,Non-Active Account Status
+CUST-02428,0.9999,Critical,122.99,Customer Complaint Flag
+CUST-02429,0.975,Critical,118.4,Non-Active Account Status
+CUST-02430,0.4785,High,59.69,Low Usage / Tenure Profile
+CUST-02431,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02432,0.9986,Critical,123.55,Non-Active Account Status
+CUST-02433,0.9064,Critical,108.99,Low Usage / Tenure Profile
+CUST-02434,0.0005,Low,0.1,Low Usage / Tenure Profile
+CUST-02435,0.0001,Low,0.04,Low Usage / Tenure Profile
+CUST-02436,0.0012,Low,0.16,Low Usage / Tenure Profile
+CUST-02437,0.0093,Low,1.12,Non-Active Account Status
+CUST-02438,0.0005,Low,0.06,Low Usage / Tenure Profile
+CUST-02439,0.0,Low,0.02,Low Usage / Tenure Profile
+CUST-02440,0.0015,Low,0.19,Low Usage / Tenure Profile
+CUST-02441,0.0025,Low,0.33,Non-Active Account Status
+CUST-02442,0.0033,Low,0.36,Non-Active Account Status
+CUST-02443,0.0028,Low,0.31,Low Usage / Tenure Profile
+CUST-02444,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-02445,0.0041,Low,0.48,Low Usage / Tenure Profile
+CUST-02446,0.0003,Low,0.14,Low Usage / Tenure Profile
+CUST-02447,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02448,0.0036,Low,0.78,Low Usage / Tenure Profile
+CUST-02449,0.0007,Low,0.09,Low Usage / Tenure Profile
+CUST-02450,0.9999,Critical,120.23,Customer Complaint Flag
+CUST-02451,0.0039,Low,0.48,Low Usage / Tenure Profile
+CUST-02452,0.0041,Low,0.51,Non-Active Account Status
+CUST-02453,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-02454,0.0009,Low,0.11,Low Usage / Tenure Profile
+CUST-02455,0.0011,Low,0.13,Low Usage / Tenure Profile
+CUST-02456,0.0002,Low,0.05,Low Usage / Tenure Profile
+CUST-02457,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02458,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02459,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02460,0.0024,Low,0.53,Low Usage / Tenure Profile
+CUST-02461,0.0007,Low,0.1,Low Usage / Tenure Profile
+CUST-02462,0.0045,Low,0.56,Customer Complaint Flag
+CUST-02463,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02464,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02465,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-02466,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02467,0.0111,Low,1.41,Non-Active Account Status
+CUST-02468,0.0006,Low,0.08,Non-Active Account Status
+CUST-02469,0.8848,Critical,106.5,Non-Active Account Status
+CUST-02470,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-02471,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02472,0.0006,Low,0.14,Low Usage / Tenure Profile
+CUST-02473,0.9934,Critical,123.02,Non-Active Account Status
+CUST-02474,0.0,Low,0.02,Low Usage / Tenure Profile
+CUST-02475,0.0003,Low,0.06,Low Usage / Tenure Profile
+CUST-02476,0.0053,Low,0.56,Low Usage / Tenure Profile
+CUST-02477,0.9986,Critical,108.45,Customer Complaint Flag
+CUST-02478,0.9986,Critical,109.77,Customer Complaint Flag
+CUST-02479,0.9984,Critical,114.48,Customer Complaint Flag
+CUST-02480,0.0018,Low,0.23,Low Usage / Tenure Profile
+CUST-02481,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02482,0.98,Critical,108.84,Non-Active Account Status
+CUST-02483,0.0012,Low,0.24,Low Usage / Tenure Profile
+CUST-02484,0.002,Low,1.46,Customer Complaint Flag
+CUST-02485,0.0001,Low,0.06,Low Usage / Tenure Profile
+CUST-02486,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02487,0.012,Low,1.5,Non-Active Account Status
+CUST-02488,0.0008,Low,0.1,Low Usage / Tenure Profile
+CUST-02489,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02490,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-02491,0.0335,Low,4.36,Non-Active Account Status
+CUST-02492,0.0066,Low,0.76,Non-Active Account Status
+CUST-02493,0.0012,Low,0.13,Low Usage / Tenure Profile
+CUST-02494,0.0009,Low,0.11,Low Usage / Tenure Profile
+CUST-02495,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-02496,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02497,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02498,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02499,0.0006,Low,0.13,Low Usage / Tenure Profile
+CUST-02500,0.9954,Critical,216.26,Low Usage / Tenure Profile
+CUST-02501,0.0015,Low,0.16,Low Usage / Tenure Profile
+CUST-02502,0.3874,Medium,47.56,Non-Active Account Status
+CUST-02503,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02504,0.0013,Low,0.17,Low Usage / Tenure Profile
+CUST-02505,0.0015,Low,0.16,Low Usage / Tenure Profile
+CUST-02506,0.0002,Low,0.05,Low Usage / Tenure Profile
+CUST-02507,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02508,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02509,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02510,0.0005,Low,0.1,Low Usage / Tenure Profile
+CUST-02511,0.0027,Low,0.32,Low Usage / Tenure Profile
+CUST-02512,0.0268,Low,3.11,Non-Active Account Status
+CUST-02513,0.0001,Low,0.08,Low Usage / Tenure Profile
+CUST-02514,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02515,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-02516,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02517,0.0248,Low,2.7,Non-Active Account Status
+CUST-02518,0.102,Low,11.3,Non-Active Account Status
+CUST-02519,0.9715,Critical,115.87,Non-Active Account Status
+CUST-02520,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02521,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02522,0.0002,Low,0.05,Low Usage / Tenure Profile
+CUST-02523,1.0,Critical,114.54,Customer Complaint Flag
+CUST-02524,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02525,0.6998,High,166.03,Low Usage / Tenure Profile
+CUST-02526,0.0007,Low,0.08,Low Usage / Tenure Profile
+CUST-02527,0.9999,Critical,128.8,Customer Complaint Flag
+CUST-02528,0.9987,Critical,128.36,Non-Active Account Status
+CUST-02529,0.9994,Critical,126.53,Customer Complaint Flag
+CUST-02530,0.0056,Low,0.69,Low Usage / Tenure Profile
+CUST-02531,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02532,0.9977,Critical,121.34,Non-Active Account Status
+CUST-02533,0.107,Low,13.16,Low Usage / Tenure Profile
+CUST-02534,0.0005,Low,0.35,Low Usage / Tenure Profile
+CUST-02535,0.0,Low,0.03,Low Usage / Tenure Profile
+CUST-02536,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02537,0.0066,Low,0.82,Non-Active Account Status
+CUST-02538,0.0008,Low,0.09,Low Usage / Tenure Profile
+CUST-02539,0.0,Low,0.02,Low Usage / Tenure Profile
+CUST-02540,0.0008,Low,0.09,Low Usage / Tenure Profile
+CUST-02541,0.0035,Low,0.42,Non-Active Account Status
+CUST-02542,0.0086,Low,1.0,Non-Active Account Status
+CUST-02543,0.0039,Low,0.44,Low Usage / Tenure Profile
+CUST-02544,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-02545,0.0094,Low,1.12,Low Usage / Tenure Profile
+CUST-02546,0.0002,Low,0.08,Low Usage / Tenure Profile
+CUST-02547,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02548,0.01,Low,2.02,Low Usage / Tenure Profile
+CUST-02549,0.0013,Low,0.26,Low Usage / Tenure Profile
+CUST-02550,1.0,Critical,207.41,Customer Complaint Flag
+CUST-02551,0.0128,Low,2.81,Low Usage / Tenure Profile
+CUST-02552,0.009,Low,1.06,Non-Active Account Status
+CUST-02553,0.0003,Low,0.08,Low Usage / Tenure Profile
+CUST-02554,0.0017,Low,0.41,Low Usage / Tenure Profile
+CUST-02555,0.0006,Low,0.12,Low Usage / Tenure Profile
+CUST-02556,0.0009,Low,0.21,Low Usage / Tenure Profile
+CUST-02557,0.0007,Low,0.14,Low Usage / Tenure Profile
+CUST-02558,0.0012,Low,0.25,Customer Complaint Flag
+CUST-02559,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02560,0.0039,Low,0.76,Low Usage / Tenure Profile
+CUST-02561,0.0004,Low,0.08,Low Usage / Tenure Profile
+CUST-02562,0.2477,Low,30.37,Non-Active Account Status
+CUST-02563,0.0019,Low,1.51,Customer Complaint Flag
+CUST-02564,0.001,Low,0.21,Low Usage / Tenure Profile
+CUST-02565,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02566,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02567,0.0991,Low,10.5,Non-Active Account Status
+CUST-02568,0.0266,Low,2.86,Non-Active Account Status
+CUST-02569,0.9992,Critical,121.94,Customer Complaint Flag
+CUST-02570,0.0001,Low,0.04,Low Usage / Tenure Profile
+CUST-02571,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02572,0.0004,Low,0.3,Low Usage / Tenure Profile
+CUST-02573,0.9992,Critical,124.46,Customer Complaint Flag
+CUST-02574,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-02575,0.0003,Low,0.06,Low Usage / Tenure Profile
+CUST-02576,0.0022,Low,0.49,Low Usage / Tenure Profile
+CUST-02577,0.9993,Critical,123.03,Customer Complaint Flag
+CUST-02578,0.9954,Critical,126.8,Non-Active Account Status
+CUST-02579,0.1985,Low,21.45,Non-Active Account Status
+CUST-02580,0.0092,Low,2.2,Low Usage / Tenure Profile
+CUST-02581,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02582,0.9911,Critical,125.65,Non-Active Account Status
+CUST-02583,0.0047,Low,0.93,Low Usage / Tenure Profile
+CUST-02584,0.0005,Low,0.32,Low Usage / Tenure Profile
+CUST-02585,0.0003,Low,0.22,Low Usage / Tenure Profile
+CUST-02586,0.0006,Low,0.14,Low Usage / Tenure Profile
+CUST-02587,0.9904,Critical,112.55,Customer Complaint Flag
+CUST-02588,0.0003,Low,0.06,Low Usage / Tenure Profile
+CUST-02589,0.0001,Low,0.04,Low Usage / Tenure Profile
+CUST-02590,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02591,0.0145,Low,1.82,Non-Active Account Status
+CUST-02592,0.0204,Low,2.62,Non-Active Account Status
+CUST-02593,0.001,Low,0.21,Low Usage / Tenure Profile
+CUST-02594,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02595,0.0006,Low,0.12,Low Usage / Tenure Profile
+CUST-02596,0.0001,Low,0.07,Low Usage / Tenure Profile
+CUST-02597,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02598,0.0051,Low,3.7,Low Usage / Tenure Profile
+CUST-02599,0.0019,Low,1.59,Low Usage / Tenure Profile
+CUST-02600,0.9987,Critical,238.8,Customer Complaint Flag
+CUST-02601,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-02602,0.0373,Low,4.57,Non-Active Account Status
+CUST-02603,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02604,0.0005,Low,0.06,Low Usage / Tenure Profile
+CUST-02605,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-02606,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-02607,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02608,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-02609,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02610,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02611,0.0012,Low,0.16,Low Usage / Tenure Profile
+CUST-02612,0.004,Low,0.5,Non-Active Account Status
+CUST-02613,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-02614,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02615,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02616,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02617,0.0862,Low,9.49,Non-Active Account Status
+CUST-02618,0.0403,Low,5.14,Non-Active Account Status
+CUST-02619,0.975,Critical,123.31,Non-Active Account Status
+CUST-02620,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02621,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02622,0.0004,Low,0.06,Low Usage / Tenure Profile
+CUST-02623,0.9988,Critical,110.75,Non-Active Account Status
+CUST-02624,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02625,0.9897,Critical,118.65,Low Usage / Tenure Profile
+CUST-02626,0.0113,Low,1.31,Low Usage / Tenure Profile
+CUST-02627,0.9966,Critical,119.17,Non-Active Account Status
+CUST-02628,0.9907,Critical,112.82,Non-Active Account Status
+CUST-02629,0.9961,Critical,112.0,Customer Complaint Flag
+CUST-02630,0.0066,Low,0.74,Low Usage / Tenure Profile
+CUST-02631,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02632,0.9817,Critical,115.74,Non-Active Account Status
+CUST-02633,0.0441,Low,5.66,Low Usage / Tenure Profile
+CUST-02634,0.0004,Low,0.08,Low Usage / Tenure Profile
+CUST-02635,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02636,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02637,0.0056,Low,0.66,Non-Active Account Status
+CUST-02638,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-02639,0.0,Low,0.02,Low Usage / Tenure Profile
+CUST-02640,0.0027,Low,0.29,Low Usage / Tenure Profile
+CUST-02641,0.0479,Low,5.93,Non-Active Account Status
+CUST-02642,0.1522,Low,18.99,Non-Active Account Status
+CUST-02643,0.0013,Low,0.16,Low Usage / Tenure Profile
+CUST-02644,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-02645,0.005,Low,0.56,Low Usage / Tenure Profile
+CUST-02646,0.0001,Low,0.05,Low Usage / Tenure Profile
+CUST-02647,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02648,0.0069,Low,1.59,Low Usage / Tenure Profile
+CUST-02649,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02650,0.9998,Critical,127.06,Customer Complaint Flag
+CUST-02651,0.0009,Low,0.23,Low Usage / Tenure Profile
+CUST-02652,0.0022,Low,0.25,Non-Active Account Status
+CUST-02653,0.0003,Low,0.07,Low Usage / Tenure Profile
+CUST-02654,0.0008,Low,0.17,Low Usage / Tenure Profile
+CUST-02655,0.0005,Low,0.11,Low Usage / Tenure Profile
+CUST-02656,0.0003,Low,0.07,Low Usage / Tenure Profile
+CUST-02657,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02658,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02659,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02660,0.0057,Low,1.17,Low Usage / Tenure Profile
+CUST-02661,0.0003,Low,0.07,Low Usage / Tenure Profile
+CUST-02662,0.0121,Low,1.4,Customer Complaint Flag
+CUST-02663,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02664,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-02665,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02666,0.0002,Low,0.06,Low Usage / Tenure Profile
+CUST-02667,0.0055,Low,0.7,Non-Active Account Status
+CUST-02668,0.0001,Low,0.02,Non-Active Account Status
+CUST-02669,0.9807,Critical,117.62,Non-Active Account Status
+CUST-02670,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02671,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02672,0.0003,Low,0.06,Low Usage / Tenure Profile
+CUST-02673,0.9998,Critical,115.3,Customer Complaint Flag
+CUST-02674,0.0,Low,0.02,Low Usage / Tenure Profile
+CUST-02675,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02676,0.0027,Low,0.59,Low Usage / Tenure Profile
+CUST-02677,0.9947,Critical,116.62,Non-Active Account Status
+CUST-02678,0.9996,Critical,126.25,Customer Complaint Flag
+CUST-02679,0.029,Low,3.61,Non-Active Account Status
+CUST-02680,0.0022,Low,0.47,Low Usage / Tenure Profile
+CUST-02681,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02682,0.9851,Critical,125.36,Non-Active Account Status
+CUST-02683,0.0032,Low,0.65,Low Usage / Tenure Profile
+CUST-02684,0.0003,Low,0.2,Low Usage / Tenure Profile
+CUST-02685,0.0001,Low,0.04,Low Usage / Tenure Profile
+CUST-02686,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-02687,0.012,Low,1.33,Non-Active Account Status
+CUST-02688,0.0002,Low,0.05,Low Usage / Tenure Profile
+CUST-02689,0.0,Low,0.02,Low Usage / Tenure Profile
+CUST-02690,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02691,0.0047,Low,0.62,Non-Active Account Status
+CUST-02692,0.0027,Low,0.31,Non-Active Account Status
+CUST-02693,0.0003,Low,0.06,Low Usage / Tenure Profile
+CUST-02694,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02695,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02696,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02697,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02698,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02699,0.0003,Low,0.07,Low Usage / Tenure Profile
+CUST-02700,0.9998,Critical,235.22,Customer Complaint Flag
+CUST-02701,0.0032,Low,0.39,Low Usage / Tenure Profile
+CUST-02702,0.491,High,58.36,Non-Active Account Status
+CUST-02703,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-02704,0.0006,Low,0.08,Low Usage / Tenure Profile
+CUST-02705,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-02706,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-02707,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02708,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02709,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02710,0.0007,Low,0.09,Low Usage / Tenure Profile
+CUST-02711,0.0516,Low,6.73,Low Usage / Tenure Profile
+CUST-02712,0.0136,Low,1.51,Customer Complaint Flag
+CUST-02713,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02714,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-02715,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-02716,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02717,0.0226,Low,2.67,Non-Active Account Status
+CUST-02718,0.3207,Medium,41.97,Non-Active Account Status
+CUST-02719,0.9749,Critical,102.54,Non-Active Account Status
+CUST-02720,0.0005,Low,0.06,Low Usage / Tenure Profile
+CUST-02721,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02722,0.0008,Low,0.1,Low Usage / Tenure Profile
+CUST-02723,1.0,Critical,114.18,Customer Complaint Flag
+CUST-02724,0.0035,Low,0.75,Low Usage / Tenure Profile
+CUST-02725,0.9862,Critical,107.76,Low Usage / Tenure Profile
+CUST-02726,0.0229,Low,2.84,Low Usage / Tenure Profile
+CUST-02727,0.9982,Critical,125.24,Non-Active Account Status
+CUST-02728,0.9996,Critical,108.43,Non-Active Account Status
+CUST-02729,0.9968,Critical,114.83,Customer Complaint Flag
+CUST-02730,0.008,Low,1.03,Low Usage / Tenure Profile
+CUST-02731,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-02732,0.9959,Critical,112.28,Non-Active Account Status
+CUST-02733,0.047,Low,5.61,Low Usage / Tenure Profile
+CUST-02734,0.0004,Low,0.08,Low Usage / Tenure Profile
+CUST-02735,0.0002,Low,0.09,Low Usage / Tenure Profile
+CUST-02736,0.0126,Low,1.47,Low Usage / Tenure Profile
+CUST-02737,0.075,Low,8.22,Non-Active Account Status
+CUST-02738,0.0019,Low,0.23,Low Usage / Tenure Profile
+CUST-02739,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02740,0.0021,Low,0.25,Low Usage / Tenure Profile
+CUST-02741,0.0123,Low,1.32,Non-Active Account Status
+CUST-02742,0.0451,Low,5.72,Non-Active Account Status
+CUST-02743,0.0077,Low,0.84,Low Usage / Tenure Profile
+CUST-02744,0.0005,Low,0.06,Low Usage / Tenure Profile
+CUST-02745,0.0013,Low,0.15,Low Usage / Tenure Profile
+CUST-02746,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02747,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02748,0.0885,Low,17.9,Low Usage / Tenure Profile
+CUST-02749,0.0006,Low,0.07,Low Usage / Tenure Profile
+CUST-02750,0.9981,Critical,105.52,Low Usage / Tenure Profile
+CUST-02751,0.0045,Low,0.5,Low Usage / Tenure Profile
+CUST-02752,0.0785,Low,9.72,Non-Active Account Status
+CUST-02753,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02754,0.0005,Low,0.05,Low Usage / Tenure Profile
+CUST-02755,0.0007,Low,0.09,Low Usage / Tenure Profile
+CUST-02756,0.0006,Low,0.14,Low Usage / Tenure Profile
+CUST-02757,0.0005,Low,0.06,Low Usage / Tenure Profile
+CUST-02758,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02759,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02760,0.003,Low,0.67,Low Usage / Tenure Profile
+CUST-02761,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-02762,0.0081,Low,1.05,Non-Active Account Status
+CUST-02763,0.0023,Low,0.45,Customer Complaint Flag
+CUST-02764,0.0007,Low,0.14,Low Usage / Tenure Profile
+CUST-02765,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-02766,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-02767,0.0133,Low,1.55,Non-Active Account Status
+CUST-02768,0.0108,Low,1.33,Non-Active Account Status
+CUST-02769,0.9927,Critical,126.03,Non-Active Account Status
+CUST-02770,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-02771,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02772,0.0002,Low,0.05,Low Usage / Tenure Profile
+CUST-02773,0.9997,Critical,128.12,Customer Complaint Flag
+CUST-02774,0.0005,Low,0.09,Low Usage / Tenure Profile
+CUST-02775,0.0005,Low,0.12,Low Usage / Tenure Profile
+CUST-02776,0.0213,Low,2.43,Low Usage / Tenure Profile
+CUST-02777,0.9994,Critical,121.79,Customer Complaint Flag
+CUST-02778,0.9997,Critical,118.34,Customer Complaint Flag
+CUST-02779,0.979,Critical,109.38,Non-Active Account Status
+CUST-02780,0.0048,Low,0.52,Low Usage / Tenure Profile
+CUST-02781,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02782,0.9927,Critical,106.8,Non-Active Account Status
+CUST-02783,0.0107,Low,2.39,Low Usage / Tenure Profile
+CUST-02784,0.0005,Low,0.36,Low Usage / Tenure Profile
+CUST-02785,0.0002,Low,0.16,Low Usage / Tenure Profile
+CUST-02786,0.0009,Low,0.12,Low Usage / Tenure Profile
+CUST-02787,0.0142,Low,1.74,Non-Active Account Status
+CUST-02788,0.0011,Low,0.13,Low Usage / Tenure Profile
+CUST-02789,0.0,Low,0.02,Low Usage / Tenure Profile
+CUST-02790,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-02791,0.0049,Low,0.62,Non-Active Account Status
+CUST-02792,0.0064,Low,0.68,Non-Active Account Status
+CUST-02793,0.0018,Low,0.23,Low Usage / Tenure Profile
+CUST-02794,0.0009,Low,0.12,Low Usage / Tenure Profile
+CUST-02795,0.0021,Low,0.27,Low Usage / Tenure Profile
+CUST-02796,0.0001,Low,0.04,Low Usage / Tenure Profile
+CUST-02797,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02798,0.0037,Low,0.78,Low Usage / Tenure Profile
+CUST-02799,0.0009,Low,0.2,Low Usage / Tenure Profile
+CUST-02800,0.9996,Critical,230.31,Customer Complaint Flag
+CUST-02801,0.001,Low,0.14,Low Usage / Tenure Profile
+CUST-02802,0.0112,Low,1.32,Non-Active Account Status
+CUST-02803,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-02804,0.0006,Low,0.07,Low Usage / Tenure Profile
+CUST-02805,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-02806,0.0003,Low,0.06,Low Usage / Tenure Profile
+CUST-02807,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02808,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02809,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02810,0.0003,Low,0.05,Low Usage / Tenure Profile
+CUST-02811,0.0023,Low,0.25,Low Usage / Tenure Profile
+CUST-02812,0.0005,Low,0.06,Customer Complaint Flag
+CUST-02813,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-02814,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02815,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02816,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02817,0.0158,Low,1.78,Non-Active Account Status
+CUST-02818,0.0014,Low,0.17,Non-Active Account Status
+CUST-02819,0.9651,Critical,112.22,Non-Active Account Status
+CUST-02820,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02821,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02822,0.0003,Low,0.07,Low Usage / Tenure Profile
+CUST-02823,0.9997,Critical,106.29,Customer Complaint Flag
+CUST-02824,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-02825,0.0346,Low,8.33,Low Usage / Tenure Profile
+CUST-02826,0.0027,Low,0.33,Low Usage / Tenure Profile
+CUST-02827,0.9986,Critical,116.9,Non-Active Account Status
+CUST-02828,0.9986,Critical,110.49,Non-Active Account Status
+CUST-02829,0.9805,Critical,123.72,Non-Active Account Status
+CUST-02830,0.0074,Low,0.92,Low Usage / Tenure Profile
+CUST-02831,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02832,0.973,Critical,113.55,Non-Active Account Status
+CUST-02833,0.0075,Low,1.61,Low Usage / Tenure Profile
+CUST-02834,0.0004,Low,0.32,Low Usage / Tenure Profile
+CUST-02835,0.0001,Low,0.06,Low Usage / Tenure Profile
+CUST-02836,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02837,0.0032,Low,0.39,Non-Active Account Status
+CUST-02838,0.0007,Low,0.08,Low Usage / Tenure Profile
+CUST-02839,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02840,0.0007,Low,0.07,Low Usage / Tenure Profile
+CUST-02841,0.0237,Low,2.98,Non-Active Account Status
+CUST-02842,0.0391,Low,4.55,Non-Active Account Status
+CUST-02843,0.0025,Low,0.29,Low Usage / Tenure Profile
+CUST-02844,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-02845,0.0141,Low,1.56,Low Usage / Tenure Profile
+CUST-02846,0.0001,Low,0.04,Low Usage / Tenure Profile
+CUST-02847,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02848,0.0033,Low,0.64,Low Usage / Tenure Profile
+CUST-02849,0.0003,Low,0.08,Low Usage / Tenure Profile
+CUST-02850,0.9999,Critical,211.37,Customer Complaint Flag
+CUST-02851,0.0119,Low,1.37,Low Usage / Tenure Profile
+CUST-02852,0.5832,High,67.74,Non-Active Account Status
+CUST-02853,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-02854,0.0018,Low,0.2,Low Usage / Tenure Profile
+CUST-02855,0.0012,Low,0.15,Low Usage / Tenure Profile
+CUST-02856,0.0006,Low,0.08,Low Usage / Tenure Profile
+CUST-02857,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-02858,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02859,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-02860,0.01,Low,1.17,Low Usage / Tenure Profile
+CUST-02861,0.0168,Low,1.95,Low Usage / Tenure Profile
+CUST-02862,0.8421,Critical,99.94,Non-Active Account Status
+CUST-02863,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02864,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02865,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-02866,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02867,0.0356,Low,4.12,Non-Active Account Status
+CUST-02868,0.0069,Low,0.83,Non-Active Account Status
+CUST-02869,0.9082,Critical,117.44,Non-Active Account Status
+CUST-02870,0.0011,Low,0.11,Low Usage / Tenure Profile
+CUST-02871,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02872,0.0005,Low,0.06,Low Usage / Tenure Profile
+CUST-02873,0.9999,Critical,105.41,Customer Complaint Flag
+CUST-02874,0.0006,Low,0.13,Low Usage / Tenure Profile
+CUST-02875,0.4243,Medium,45.82,Low Usage / Tenure Profile
+CUST-02876,0.0044,Low,0.49,Low Usage / Tenure Profile
+CUST-02877,0.9999,Critical,112.07,Customer Complaint Flag
+CUST-02878,0.9996,Critical,115.34,Non-Active Account Status
+CUST-02879,0.9435,Critical,112.03,Non-Active Account Status
+CUST-02880,0.005,Low,0.53,Low Usage / Tenure Profile
+CUST-02881,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-02882,0.9923,Critical,106.51,Non-Active Account Status
+CUST-02883,0.1528,Low,18.23,Low Usage / Tenure Profile
+CUST-02884,0.0007,Low,0.15,Low Usage / Tenure Profile
+CUST-02885,0.0001,Low,0.05,Low Usage / Tenure Profile
+CUST-02886,0.0151,Low,1.67,Low Usage / Tenure Profile
+CUST-02887,0.0447,Low,4.72,Non-Active Account Status
+CUST-02888,0.0028,Low,0.36,Low Usage / Tenure Profile
+CUST-02889,0.0002,Low,0.06,Low Usage / Tenure Profile
+CUST-02890,0.0015,Low,0.16,Low Usage / Tenure Profile
+CUST-02891,0.0024,Low,0.26,Non-Active Account Status
+CUST-02892,0.017,Low,2.22,Non-Active Account Status
+CUST-02893,0.0081,Low,0.98,Low Usage / Tenure Profile
+CUST-02894,0.0011,Low,0.13,Low Usage / Tenure Profile
+CUST-02895,0.002,Low,0.26,Low Usage / Tenure Profile
+CUST-02896,0.0001,Low,0.05,Low Usage / Tenure Profile
+CUST-02897,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-02898,0.0028,Low,0.57,Low Usage / Tenure Profile
+CUST-02899,0.0007,Low,0.09,Low Usage / Tenure Profile
+CUST-02900,0.9991,Critical,115.81,Low Usage / Tenure Profile
+CUST-02901,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-02902,0.1108,Low,14.33,Non-Active Account Status
+CUST-02903,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-02904,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-02905,0.0005,Low,0.11,Low Usage / Tenure Profile
+CUST-02906,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-02907,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02908,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02909,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02910,0.0004,Low,0.09,Low Usage / Tenure Profile
+CUST-02911,0.0002,Low,0.05,Low Usage / Tenure Profile
+CUST-02912,0.0039,Low,0.43,Non-Active Account Status
+CUST-02913,0.0001,Low,0.1,Low Usage / Tenure Profile
+CUST-02914,0.0015,Low,0.33,Low Usage / Tenure Profile
+CUST-02915,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02916,0.0004,Low,0.07,Low Usage / Tenure Profile
+CUST-02917,0.0027,Low,0.3,Non-Active Account Status
+CUST-02918,0.0008,Low,0.1,Non-Active Account Status
+CUST-02919,0.9985,Critical,105.63,Non-Active Account Status
+CUST-02920,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02921,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02922,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-02923,0.9996,Critical,109.04,Customer Complaint Flag
+CUST-02924,0.0,Low,0.02,Low Usage / Tenure Profile
+CUST-02925,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02926,0.0013,Low,0.29,Low Usage / Tenure Profile
+CUST-02927,0.9986,Critical,122.65,Customer Complaint Flag
+CUST-02928,0.997,Critical,119.93,Customer Complaint Flag
+CUST-02929,0.9867,Critical,112.96,Non-Active Account Status
+CUST-02930,0.0015,Low,0.33,Low Usage / Tenure Profile
+CUST-02931,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02932,0.9887,Critical,109.09,Non-Active Account Status
+CUST-02933,0.0031,Low,0.67,Low Usage / Tenure Profile
+CUST-02934,0.0002,Low,0.13,Low Usage / Tenure Profile
+CUST-02935,0.0001,Low,0.09,Low Usage / Tenure Profile
+CUST-02936,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02937,0.0134,Low,1.51,Non-Active Account Status
+CUST-02938,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02939,0.0001,Low,0.04,Low Usage / Tenure Profile
+CUST-02940,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02941,0.0385,Low,5.04,Non-Active Account Status
+CUST-02942,0.0313,Low,3.46,Non-Active Account Status
+CUST-02943,0.0013,Low,0.3,Low Usage / Tenure Profile
+CUST-02944,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-02945,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02946,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02947,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02948,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02949,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02950,0.9864,Critical,232.3,Low Usage / Tenure Profile
+CUST-02951,0.0129,Low,2.59,Low Usage / Tenure Profile
+CUST-02952,0.3032,Medium,37.97,Non-Active Account Status
+CUST-02953,0.0015,Low,0.3,Low Usage / Tenure Profile
+CUST-02954,0.0022,Low,0.51,Low Usage / Tenure Profile
+CUST-02955,0.0005,Low,0.11,Low Usage / Tenure Profile
+CUST-02956,0.0019,Low,0.4,Low Usage / Tenure Profile
+CUST-02957,0.0015,Low,0.3,Low Usage / Tenure Profile
+CUST-02958,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02959,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02960,0.0054,Low,1.29,Low Usage / Tenure Profile
+CUST-02961,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02962,0.0139,Low,1.82,Non-Active Account Status
+CUST-02963,0.0001,Low,0.08,Low Usage / Tenure Profile
+CUST-02964,0.0017,Low,0.37,Low Usage / Tenure Profile
+CUST-02965,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-02966,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-02967,0.0741,Low,8.4,Non-Active Account Status
+CUST-02968,0.0243,Low,2.73,Non-Active Account Status
+CUST-02969,0.9805,Critical,117.61,Non-Active Account Status
+CUST-02970,0.0003,Low,0.06,Low Usage / Tenure Profile
+CUST-02971,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02972,0.0007,Low,0.16,Low Usage / Tenure Profile
+CUST-02973,0.9979,Critical,369.56,Customer Complaint Flag
+CUST-02974,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-02975,0.0002,Low,0.05,Low Usage / Tenure Profile
+CUST-02976,0.0779,Low,18.14,Low Usage / Tenure Profile
+CUST-02977,0.9981,Critical,121.81,Customer Complaint Flag
+CUST-02978,0.9984,Critical,123.28,Customer Complaint Flag
+CUST-02979,0.985,Critical,121.81,Non-Active Account Status
+CUST-02980,0.0316,Low,7.44,Low Usage / Tenure Profile
+CUST-02981,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-02982,0.9918,Critical,111.28,Non-Active Account Status
+CUST-02983,0.0348,Low,6.88,Low Usage / Tenure Profile
+CUST-02984,0.0004,Low,0.28,Low Usage / Tenure Profile
+CUST-02985,0.0003,Low,0.2,Low Usage / Tenure Profile
+CUST-02986,0.0007,Low,0.14,Low Usage / Tenure Profile
+CUST-02987,0.0076,Low,0.81,Non-Active Account Status
+CUST-02988,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-02989,0.0002,Low,0.06,Low Usage / Tenure Profile
+CUST-02990,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-02991,0.9991,Critical,125.53,Customer Complaint Flag
+CUST-02992,0.0162,Low,2.05,Non-Active Account Status
+CUST-02993,0.0011,Low,0.24,Low Usage / Tenure Profile
+CUST-02994,0.0003,Low,0.06,Low Usage / Tenure Profile
+CUST-02995,0.0073,Low,1.62,Low Usage / Tenure Profile
+CUST-02996,0.0001,Low,0.04,Low Usage / Tenure Profile
+CUST-02997,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-02998,0.0067,Low,1.36,Low Usage / Tenure Profile
+CUST-02999,0.0016,Low,0.37,Low Usage / Tenure Profile
+CUST-03000,0.9994,Critical,197.81,Customer Complaint Flag
+CUST-03001,0.0009,Low,0.11,Low Usage / Tenure Profile
+CUST-03002,0.9919,Critical,119.5,Non-Active Account Status
+CUST-03003,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-03004,0.0005,Low,0.06,Low Usage / Tenure Profile
+CUST-03005,0.0021,Low,0.23,Low Usage / Tenure Profile
+CUST-03006,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-03007,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-03008,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-03009,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-03010,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-03011,0.0109,Low,1.23,Low Usage / Tenure Profile
+CUST-03012,0.0031,Low,0.39,Non-Active Account Status
+CUST-03013,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-03014,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-03015,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-03016,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-03017,0.0132,Low,1.71,Non-Active Account Status
+CUST-03018,0.0243,Low,2.61,Non-Active Account Status
+CUST-03019,0.7798,Critical,88.47,Non-Active Account Status
+CUST-03020,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-03021,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-03022,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-03023,0.9993,Critical,117.22,Non-Active Account Status
+CUST-03024,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-03025,0.9955,Critical,112.59,Low Usage / Tenure Profile
+CUST-03026,0.0014,Low,0.15,Low Usage / Tenure Profile
+CUST-03027,0.9999,Critical,111.89,Customer Complaint Flag
+CUST-03028,0.9972,Critical,127.08,Non-Active Account Status
+CUST-03029,0.9961,Critical,120.19,Non-Active Account Status
+CUST-03030,0.0358,Low,4.11,Low Usage / Tenure Profile
+CUST-03031,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-03032,0.9907,Critical,105.57,Non-Active Account Status
+CUST-03033,0.0498,Low,5.56,Low Usage / Tenure Profile
+CUST-03034,0.0014,Low,0.28,Customer Complaint Flag
+CUST-03035,0.0002,Low,0.09,Low Usage / Tenure Profile
+CUST-03036,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-03037,0.0168,Low,2.03,Non-Active Account Status
+CUST-03038,0.0021,Low,0.22,Low Usage / Tenure Profile
+CUST-03039,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-03040,0.002,Low,0.25,Low Usage / Tenure Profile
+CUST-03041,0.0964,Low,11.07,Non-Active Account Status
+CUST-03042,0.0317,Low,4.09,Non-Active Account Status
+CUST-03043,0.0023,Low,0.29,Low Usage / Tenure Profile
+CUST-03044,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-03045,0.0057,Low,0.71,Low Usage / Tenure Profile
+CUST-03046,0.0003,Low,0.12,Low Usage / Tenure Profile
+CUST-03047,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-03048,0.0213,Low,4.77,Low Usage / Tenure Profile
+CUST-03049,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-03050,1.0,Critical,111.42,Customer Complaint Flag
+CUST-03051,0.0009,Low,0.11,Low Usage / Tenure Profile
+CUST-03052,0.0437,Low,4.7,Non-Active Account Status
+CUST-03053,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-03054,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-03055,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-03056,0.0005,Low,0.1,Low Usage / Tenure Profile
+CUST-03057,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-03058,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-03059,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-03060,0.0005,Low,0.1,Low Usage / Tenure Profile
+CUST-03061,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-03062,0.0016,Low,0.19,Non-Active Account Status
+CUST-03063,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-03064,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-03065,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-03066,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-03067,0.0161,Low,1.86,Non-Active Account Status
+CUST-03068,0.0195,Low,2.14,Non-Active Account Status
+CUST-03069,0.975,Critical,120.97,Non-Active Account Status
+CUST-03070,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-03071,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-03072,0.0002,Low,0.05,Low Usage / Tenure Profile
+CUST-03073,0.9999,Critical,126.22,Customer Complaint Flag
+CUST-03074,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-03075,0.0089,Low,2.09,Low Usage / Tenure Profile
+CUST-03076,0.0033,Low,0.42,Low Usage / Tenure Profile
+CUST-03077,0.9999,Critical,113.69,Customer Complaint Flag
+CUST-03078,0.9991,Critical,120.79,Non-Active Account Status
+CUST-03079,0.9855,Critical,119.09,Non-Active Account Status
+CUST-03080,0.003,Low,0.34,Low Usage / Tenure Profile
+CUST-03081,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-03082,0.9958,Critical,107.43,Non-Active Account Status
+CUST-03083,0.0124,Low,2.8,Low Usage / Tenure Profile
+CUST-03084,0.0004,Low,0.3,Low Usage / Tenure Profile
+CUST-03085,0.0002,Low,0.14,Low Usage / Tenure Profile
+CUST-03086,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-03087,0.0023,Low,0.25,Non-Active Account Status
+CUST-03088,0.0008,Low,0.1,Low Usage / Tenure Profile
+CUST-03089,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-03090,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-03091,0.0116,Low,1.48,Non-Active Account Status
+CUST-03092,0.005,Low,0.65,Non-Active Account Status
+CUST-03093,0.0028,Low,0.35,Low Usage / Tenure Profile
+CUST-03094,0.0004,Low,0.05,Low Usage / Tenure Profile
+CUST-03095,0.0009,Low,0.11,Low Usage / Tenure Profile
+CUST-03096,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-03097,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-03098,0.0005,Low,0.11,Low Usage / Tenure Profile
+CUST-03099,0.0003,Low,0.06,Low Usage / Tenure Profile
+CUST-03100,1.0,Critical,201.41,Customer Complaint Flag
+CUST-03101,0.0009,Low,0.11,Low Usage / Tenure Profile
+CUST-03102,0.0437,Low,4.81,Non-Active Account Status
+CUST-03103,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-03104,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-03105,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-03106,0.0005,Low,0.11,Low Usage / Tenure Profile
+CUST-03107,0.0002,Low,0.03,Low Usage / Tenure Profile
+CUST-03108,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-03109,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-03110,0.0005,Low,0.11,Low Usage / Tenure Profile
+CUST-03111,0.0003,Low,0.03,Low Usage / Tenure Profile
+CUST-03112,0.0016,Low,0.18,Non-Active Account Status
+CUST-03113,0.0002,Low,0.14,Low Usage / Tenure Profile
+CUST-03114,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-03115,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-03116,0.0001,Low,0.02,Low Usage / Tenure Profile
+CUST-03117,0.0161,Low,1.75,Non-Active Account Status
+CUST-03118,0.0195,Low,2.39,Non-Active Account Status
+CUST-03119,0.975,Critical,109.16,Non-Active Account Status
+CUST-03120,0.0001,Low,0.01,Low Usage / Tenure Profile
+CUST-03121,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-03122,0.0002,Low,0.04,Low Usage / Tenure Profile
+CUST-03123,0.9999,Critical,113.57,Customer Complaint Flag
+CUST-03124,0.0002,Low,0.13,Low Usage / Tenure Profile
+CUST-03125,0.0089,Low,1.8,Low Usage / Tenure Profile
+CUST-03126,0.0033,Low,0.36,Low Usage / Tenure Profile
+CUST-03127,0.9999,Critical,119.09,Customer Complaint Flag
+CUST-03128,0.9996,Critical,108.2,Customer Complaint Flag
+CUST-03129,0.9855,Critical,121.16,Non-Active Account Status
+CUST-03130,0.003,Low,0.39,Low Usage / Tenure Profile
+CUST-03131,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-03132,0.9999,Critical,128.51,Customer Complaint Flag
+CUST-03133,0.0124,Low,2.46,Low Usage / Tenure Profile
+CUST-03134,0.0004,Low,0.25,Low Usage / Tenure Profile
+CUST-03135,0.0002,Low,0.14,Low Usage / Tenure Profile
+CUST-03136,0.0003,Low,0.04,Low Usage / Tenure Profile
+CUST-03137,0.0023,Low,0.29,Non-Active Account Status
+CUST-03138,0.0008,Low,0.09,Low Usage / Tenure Profile
+CUST-03139,0.0,Low,0.01,Low Usage / Tenure Profile
+CUST-03140,0.0002,Low,0.02,Low Usage / Tenure Profile
+CUST-03141,0.0116,Low,1.31,Non-Active Account Status
+CUST-03142,0.005,Low,0.55,Non-Active Account Status
+CUST-03143,0.0028,Low,0.36,Low Usage / Tenure Profile
+CUST-03144,0.0004,Low,0.04,Low Usage / Tenure Profile
+CUST-03145,0.0009,Low,0.12,Low Usage / Tenure Profile
+CUST-03146,0.0001,Low,0.03,Low Usage / Tenure Profile
+CUST-03147,0.0,Low,0.0,Low Usage / Tenure Profile
+CUST-03148,0.0005,Low,0.12,Low Usage / Tenure Profile
+CUST-03149,0.0003,Low,0.07,Low Usage / Tenure Profile
+CUST-03150,1.0,Critical,202.07,Customer Complaint Flag

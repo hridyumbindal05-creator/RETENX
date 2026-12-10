@@ -1,0 +1,166 @@
+{
+  "trained_at_utc": "2026-12-10T16:27:48.932212+00:00",
+  "dataset_rows": 3150,
+  "train_rows": 2520,
+  "test_rows": 630,
+  "selected_model": "XGBoost",
+  "selection_criterion": "0.60 * ROC-AUC + 0.40 * PR-AUC on stratified 20% holdout test set",
+  "models": [
+    {
+      "accuracy": 0.8333,
+      "precision": 0.4831,
+      "recall": 0.8687,
+      "f1_score": 0.6209,
+      "roc_auc": 0.93,
+      "pr_auc": 0.7701,
+      "brier_score": 0.1072,
+      "confusion_matrix": [
+        [
+          439,
+          92
+        ],
+        [
+          13,
+          86
+        ]
+      ],
+      "cv_roc_auc": 0.9361,
+      "best_params": {
+        "C": 5.0
+      },
+      "model_name": "Logistic Regression",
+      "is_selected": false
+    },
+    {
+      "accuracy": 0.9603,
+      "precision": 0.8364,
+      "recall": 0.9293,
+      "f1_score": 0.8804,
+      "roc_auc": 0.9874,
+      "pr_auc": 0.9365,
+      "brier_score": 0.034,
+      "confusion_matrix": [
+        [
+          513,
+          18
+        ],
+        [
+          7,
+          92
+        ]
+      ],
+      "cv_roc_auc": 0.9869,
+      "best_params": {
+        "max_depth": 12,
+        "n_estimators": 250
+      },
+      "model_name": "Random Forest",
+      "is_selected": false
+    },
+    {
+      "accuracy": 0.9619,
+      "precision": 0.8378,
+      "recall": 0.9394,
+      "f1_score": 0.8857,
+      "roc_auc": 0.9922,
+      "pr_auc": 0.9629,
+      "brier_score": 0.0289,
+      "confusion_matrix": [
+        [
+          513,
+          18
+        ],
+        [
+          6,
+          93
+        ]
+      ],
+      "cv_roc_auc": 0.9885,
+      "best_params": {
+        "learning_rate": 0.1,
+        "max_depth": 6,
+        "n_estimators": 250
+      },
+      "model_name": "XGBoost",
+      "is_selected": true
+    }
+  ],
+  "global_shap_importance": [
+    {
+      "feature": "status",
+      "business_label": "Account Activity Status",
+      "mean_abs_shap": 2.1145
+    },
+    {
+      "feature": "seconds_of_use",
+      "business_label": "Total Call Duration (Seconds)",
+      "mean_abs_shap": 1.1382
+    },
+    {
+      "feature": "frequency_of_use",
+      "business_label": "Call Frequency",
+      "mean_abs_shap": 0.9329
+    },
+    {
+      "feature": "complains",
+      "business_label": "Customer Complaint Flag",
+      "mean_abs_shap": 0.8793
+    },
+    {
+      "feature": "call_failure",
+      "business_label": "Failed Call Count",
+      "mean_abs_shap": 0.8047
+    },
+    {
+      "feature": "avg_call_duration_sec",
+      "business_label": "Average Call Duration",
+      "mean_abs_shap": 0.7487
+    },
+    {
+      "feature": "subscription_length",
+      "business_label": "Subscription Tenure (Months)",
+      "mean_abs_shap": 0.6817
+    },
+    {
+      "feature": "distinct_called_numbers",
+      "business_label": "Distinct Contacts Called",
+      "mean_abs_shap": 0.4887
+    },
+    {
+      "feature": "age",
+      "business_label": "Subscriber Age",
+      "mean_abs_shap": 0.4845
+    },
+    {
+      "feature": "customer_value",
+      "business_label": "Customer Value Index",
+      "mean_abs_shap": 0.4694
+    },
+    {
+      "feature": "frequency_of_sms",
+      "business_label": "SMS Frequency",
+      "mean_abs_shap": 0.4318
+    },
+    {
+      "feature": "engagement_score",
+      "business_label": "Composite Engagement Score",
+      "mean_abs_shap": 0.2936
+    },
+    {
+      "feature": "charge_amount",
+      "business_label": "Charge Tier (0-9)",
+      "mean_abs_shap": 0.2719
+    },
+    {
+      "feature": "sms_to_call_ratio",
+      "business_label": "SMS-to-Call Ratio",
+      "mean_abs_shap": 0.2677
+    },
+    {
+      "feature": "tariff_plan",
+      "business_label": "Tariff Plan Type",
+      "mean_abs_shap": 0.0
+    }
+  ],
+  "causal_disclaimer": "SHAP values quantify statistical feature contributions to model predictions, not proven causal effects. Retention interventions should be validated via A/B testing."
+}

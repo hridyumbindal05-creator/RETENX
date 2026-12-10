@@ -1,0 +1,4 @@
+model_name,is_selected,cv_roc_auc,accuracy,precision,recall,f1_score,roc_auc,pr_auc,brier_score
+Logistic Regression,False,0.9361,0.8333,0.4831,0.8687,0.6209,0.93,0.7701,0.1072
+Random Forest,False,0.9869,0.9603,0.8364,0.9293,0.8804,0.9874,0.9365,0.034
+XGBoost,True,0.9885,0.9619,0.8378,0.9394,0.8857,0.9922,0.9629,0.0289

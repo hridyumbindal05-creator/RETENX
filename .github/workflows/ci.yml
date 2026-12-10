@@ -1,0 +1,43 @@
+name: RETENX CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  backend-and-frontend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run ETL, Synthetic Data, Seed, ML, and Pytest
+        run: |
+          python -m analytics.etl
+          python -m analytics.synthetic_data
+          python -m database.seed
+          python -m machine_learning.train
+          python -c "from backend.app.core.database import SessionLocal; from machine_learning.predictor import score_all_customers_to_db; db = SessionLocal(); score_all_customers_to_db(db); db.close()"
+          pytest -v tests/test_retenx.py
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Build Frontend
+        working-directory: frontend
+        run: |
+          npm ci
+          npm run build

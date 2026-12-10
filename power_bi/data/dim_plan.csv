@@ -1,0 +1,5 @@
+plan_id,plan_name,billing_cycle,monthly_fee,tier
+1,Starter Pay-As-You-Go,Monthly,19.0,Basic
+2,Standard Mobile,Monthly,35.0,Standard
+3,Business Pro,Monthly,65.0,Pro
+4,Enterprise Unlimited,Annual,120.0,Enterprise

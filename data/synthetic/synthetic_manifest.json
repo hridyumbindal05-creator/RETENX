@@ -1,0 +1,16 @@
+{
+  "generated_at_utc": "2026-12-10T16:26:21.675848+00:00",
+  "seed": 42,
+  "data_classification": "SYNTHETIC_DEMO",
+  "record_counts": {
+    "subscription_plans": 4,
+    "subscriptions": 3150,
+    "transactions": 105000,
+    "payments": 65081,
+    "support_tickets": 2309,
+    "interactions": 15000,
+    "campaigns": 4,
+    "campaign_results": 2086,
+    "total_synthetic_records": 192634
+  }
+}

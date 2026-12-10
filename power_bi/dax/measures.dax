@@ -1,0 +1,90 @@
+// ============================================================================
+// RETENX Power BI DAX Measures Library (22 Measures)
+// ============================================================================
+
+// 1. Customer KPIs
+Total Customers = COUNTROWS(dim_customer)
+
+Active Customers = CALCULATE(COUNTROWS(dim_customer), dim_customer[churn] = 0)
+
+Churned Customers = CALCULATE(COUNTROWS(dim_customer), dim_customer[churn] = 1)
+
+Churn Rate % = DIVIDE([Churned Customers], [Total Customers], 0)
+
+Retention Rate % = 1 - [Churn Rate %]
+
+Complainant Churn Rate % =
+CALCULATE(
+    [Churn Rate %],
+    dim_customer[complains] = 1
+)
+
+Non-Complainant Churn Rate % =
+CALCULATE(
+    [Churn Rate %],
+    dim_customer[complains] = 0
+)
+
+Average Engagement Score = AVERAGE(dim_customer[engagement_score])
+
+Average Tenure (Months) = AVERAGE(dim_customer[subscription_length])
+
+// 2. Revenue & Subscription KPIs (Synthetic Demo Layer)
+Active MRR =
+CALCULATE(
+    SUM(fact_subscriptions[monthly_recurring_revenue]),
+    fact_subscriptions[status] = "Active"
+)
+
+Total MRR = SUM(fact_subscriptions[monthly_recurring_revenue])
+
+ARPU = DIVIDE([Total MRR], [Total Customers], 0)
+
+Estimated Realized CLV = [ARPU] * [Average Tenure (Months)]
+
+Completed Transaction Revenue =
+CALCULATE(
+    SUM(fact_transactions[amount]),
+    fact_transactions[status] = "Completed"
+)
+
+Previous Month Revenue =
+CALCULATE(
+    [Completed Transaction Revenue],
+    DATEADD(dim_date[date_key], -1, MONTH)
+)
+
+MoM Revenue Growth % =
+DIVIDE(
+    [Completed Transaction Revenue] - [Previous Month Revenue],
+    [Previous Month Revenue],
+    0
+)
+
+// 3. Predictive Churn Risk KPIs
+High & Critical Risk Customers =
+CALCULATE(
+    COUNTROWS(fact_churn_predictions),
+    fact_churn_predictions[risk_tier] IN {"High", "Critical"}
+)
+
+Expected 6M Revenue at Risk = SUM(fact_churn_predictions[expected_revenue_at_risk])
+
+// 4. Campaign Performance KPIs (Simulated Outcomes)
+Campaign Spend = SUM(fact_campaign_results[offer_cost])
+
+Campaign Simulated Saved = SUM(fact_campaign_results[simulated_revenue_saved])
+
+Campaign ROI % =
+DIVIDE(
+    [Campaign Simulated Saved] - [Campaign Spend],
+    [Campaign Spend],
+    0
+)
+
+Campaign Response Rate % =
+DIVIDE(
+    SUM(fact_campaign_results[responded]),
+    COUNTROWS(fact_campaign_results),
+    0
+)
